@@ -106,3 +106,280 @@ $\lim_{x \to -\infty} \rho(x, t) = \rho_- > 0$ and $\lim_{x \to +\infty} \rho(x,
 
 $\lim_{x \to -\infty} \rho(x, t) = 0$ and $\int_{-\infty}^{+\infty} \rho(x, t)\, dx = M > 0$.
 \end{problembox}
+\begin{problembox}{PDE-010}{Louisiana State University Lsu \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+We denote $x = \varphi(X, t) = \varphi_t(X)$ the transformation from material to spatial coordinates. For a field $\Phi(x, t)$ in spatial coordinates, we denote $\frac{d}{dt} \Phi(x, t) = \frac{\partial}{\partial t} \left[ \Phi(\varphi(X, t), t) \right] \big|_{X = \varphi_t^{-1}(x)}$.
+
+Consider a body $B$. Let $S(x, t)$ be the Cauchy stress tensor, $v(x, t)$ the velocity spatial field, $\rho(x, t)$ the mass density spatial field, and $\rho(x, t) b(x, t)$ the body force field. Assume all fields smooth. Recall the balance equations in spatial coordinates: $\rho \frac{d}{dt} v = \nabla \cdot S + \rho b$ and $S = S^T$.
+
+Prove that for any $\Omega \subset B$ open with smooth boundary, and $\Omega_t := \varphi_t(\Omega)$, then
+
+$$
+\int_{\Omega_t} \rho v \cdot \frac{d}{dt} v\, dV_x + \frac{1}{2} \int_{\Omega_t} S : (\nabla_x v + \nabla_x v^T)\, dV_x = \int_{\partial \Omega_t} v \cdot Sn\, dA_x + \int_{\Omega_t} \rho b \cdot v\, dV_x.
+$$
+
+Here $A : B$ is understood as the inner product between second order tensors $A$ and $B$. Recall $(\nabla \cdot S)_i = \sum_j \frac{\partial}{\partial x_j} S_{ij}$.
+\end{problembox}
+
+\begin{problembox}{PDE-011}{Louisiana State University Lsu \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+We denote $x = \varphi(X, t) = \varphi_t(X)$ the transformation from material to spatial coordinates. For a vector field $\Phi(x, t)$ in spatial coordinates, we denote $\frac{d}{dt} \Phi(x, t) = \frac{\partial}{\partial t} \left[ \Phi(\varphi(X, t), t) \right] \big|_{X = \varphi_t^{-1}(x)}$.
+
+Let $\Phi(x, t)$ be a vector field in spatial coordinates.
+
+\textbf{(a)} Show $\frac{d}{dt} \Phi = \frac{\partial}{\partial t} \Phi + (\nabla_x \Phi) \Phi$.
+
+\textbf{(b)} Let $\Omega \subset B$ be open, and $\Omega_t = \varphi_t(\Omega)$. Find $G(x, t)$ such that $\frac{d}{dt} \int_{\Omega_t} \Phi(x, t)\, dx = \int_{\Omega_t} G(x, t)\, dx$.
+\end{problembox}
+
+\begin{problembox}{PDE-012}{Louisiana State University Lsu \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Let the vector fields $E$ and $H$ in $\mathbb{R}^3$ (with coordinates $(x_1, x_2, x_3)$) satisfy the free harmonic Maxwell system $\nabla \times E = i\omega \mu H$ and $\nabla \times H = -i\omega \varepsilon E$. Suppose that $E$ and $H$ are independent of $x_3$, that $H$ is perpendicular to the $(x_1, x_2)$-plane, and that $\varepsilon$ and $\mu$ are smooth scalar functions of $x_1$ and $x_2$ alone, and $\varepsilon(x_1, x_2) \neq 0$. Show that the Maxwell system can be reduced to a single scalar second-order PDE for $H$.
+\end{problembox}
+
+\begin{problembox}{PDE-013}{Louisiana State University Lsu \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
+Let $\Omega \subset \mathbb{R}^3$ be bounded and open and $0 < \tau_1 < \tau(x) < \tau_2$. Consider the PDE in the weak sense, $\nabla \cdot A(x) \nabla u(x) + \lambda \tau(x) u(x) = f(x)$ for $f \in L^2(\Omega)$ where $A(x) \in \mathbb{R}^{3 \times 3}$ is self-adjoint with eigenvalues bounded above and below by positive real numbers. Define $H_0^1(\Omega)$ as the closure of $C_c^\infty(\Omega)$ with respect to the norm $\|\psi\|_1^2 := \int_\Omega \nabla \psi(x) \cdot A(x) \nabla \psi(x)\, dx$. Show there exists a weak solution in $H_0^1(\Omega)$ for all $\lambda$ except possibly a countable set.
+\end{problembox}
+
+\begin{problembox}{PDE-014}{Louisiana State University Lsu \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Let a deformation map $\varphi : \mathbb{R}^{3+1} \to \mathbb{R}^3$ define a time-varying spatial coordinate $x = \varphi(X, t)$ and spatial velocity field $v(x, t) = \partial_t \varphi(X, t)$; and define $F(X, t) = \nabla_X \varphi(X, t)$.
+
+\textbf{(a)} Prove $\frac{\partial}{\partial t} \det F(X, t) = \det F(X, t) (\nabla_x \cdot v)(x, t) \big|_{x = \varphi(X, t)}$.
+
+\textbf{(b)} Prove $\frac{d}{dt} v(x, t) = \frac{\partial}{\partial t} v(x, t) + (\nabla_x v(x, t)) v(x, t)$, where $\frac{d}{dt}$ is understood as the partial time derivative of fields in material coordinates $(X, t)$.
+\end{problembox}
+
+\begin{problembox}{PDE-015}{Louisiana State University Lsu \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Retain the notation from Problem 1. Define an evolving body in $\mathbb{R}^3$ by starting with a set $B_0 \subset \mathbb{R}^3$ and putting $B_t = \varphi(B_0, t)$. The body at time $t$ has density field $\rho(x, t)$, Cauchy stress tensor $S(x, t)$, and body force $\rho(x, t) b(x, t)$. Assume all fields are smooth. Let the kinetic energy of $\Omega_t \subset B_t$ be defined as $K[\Omega_t] = \int_{\Omega_t} \frac{1}{2} \rho(x, t) v(x, t) \cdot v(x, t)\, dV_x$.
+
+Consider the following balance equations in spatial coordinates: $\rho \frac{d}{dt} v = \nabla_x \cdot S + \rho b$, $\partial_t \rho + \nabla_x \cdot (\rho v) = 0$, $S = S^T$.
+
+\textbf{(a)} Prove $\nabla_x \cdot (S^T v) = (\nabla_x \cdot S) \cdot v + S : \nabla_x v$.
+
+\textbf{(b)} Prove that for any $\Omega_t = \varphi_t(\Omega)$, $\Omega \subset B$ open,
+
+$$
+\int_{\Omega_t} \rho v \cdot \frac{d}{dt} v\, dV_x + \int_{\Omega_t} S : \mathrm{sym}(\nabla_x v)\, dV_x = \int_{\partial \Omega_t} v \cdot Sn\, dA_x + \int_{\Omega_t} \rho b \cdot v\, dV_x.
+$$
+\end{problembox}
+
+\begin{problembox}{PDE-016}{University Of California Berkeley Ucb \textperiodcentered\ 2025 \textperiodcentered\ general examination \textperiodcentered\ original problem 1}
+Soient $a$ et $b$ des constantes réelles. Trouver (avec preuve) toutes les fonctions lisses bornées $u$ de $\mathbb{R}^2$ dans $\mathbb{R}$ vérifiant
+
+$$
+a\, \frac{\partial u}{\partial x} + b\, \frac{\partial u}{\partial y} = u.
+$$
+\end{problembox}
+
+\begin{problembox}{PDE-017}{University Of California Berkeley Ucb \textperiodcentered\ 2025 \textperiodcentered\ general examination \textperiodcentered\ original problem 2}
+Soit $f(x, t)$ ($x \in \mathbb{R}$, $t \ge 0$) une solution lisse de l'équation de la chaleur sur un cercle, c'est-à-dire $\frac{\partial f}{\partial t} = \frac{\partial^2 f}{\partial x^2}$ avec $f(x + 1, t) = f(x, t)$.
+
+Prouver que la chaleur totale $\displaystyle\int_0^1 f(x, t)\, dx$ est conservée, c'est-à-dire qu'elle ne dépend pas de $t$.
+\end{problembox}
+
+\begin{problembox}{PDE-018}{University Of Iowa \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Let $\Omega=B_2\setminus\overline{B_1}\subset\mathbb R^n$, $f\in L^2(\Omega)$, and $g\in L^2(\partial B_1)$. Define a weak solution and prove existence and uniqueness for $-\Delta u=f$ in $\Omega$, $\partial_\nu u+2u=g$ on $\partial B_1$, and $u=2$ on $\partial B_2$.
+\end{problembox}
+
+\begin{problembox}{PDE-019}{University Of Iowa \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+For $x>0$ and $t>0$, solve $u_t-u_{xx}=0$ with $u(x,0)=x^2$ and $u(0,t)=0$. Prove existence of a classical solution and uniqueness.
+\end{problembox}
+\begin{problembox}{PDE-020}{Louisiana State University Lsu \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Suppose we had a system with a fixed uniform rate of mass decay described as follows. Let $x = \varphi(X, t) = \varphi_t(X)$ be the map from material coordinates to spatial coordinates, and let $\rho(x, t)$ be the spatial mass density field and let $v(x, t) = \frac{\partial}{\partial t} \varphi(X, t)$. Assume all fields are smooth. Suppose for $\Omega \subset B$ open where $B$ is the body and $\Omega_t = \varphi_t(\Omega)$ that we have the mass function $\mathrm{mass}[\Omega_t] = \int_{\Omega_t} \rho(x, t)\, dV_x$.
+
+Suppose $\frac{d}{dt} \mathrm{mass}[\Omega_t] = -\int_{\Omega_t} \gamma(x, t) \rho(x, t)\, dV_x$ for some smooth function $\gamma(x, t) > 0$. From the mass relation, derive the PDE in spatial coordinates
+
+$$
+\frac{\partial}{\partial t} \rho(x, t) + \nabla_x \cdot (\rho(x, t) v(x, t)) = -\gamma(x, t) \rho(x, t), \qquad x \in \varphi_t(B),\ t \ge 0.
+$$
+\end{problembox}
+
+\begin{problembox}{PDE-021}{Louisiana State University Lsu \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Let $\Omega = \{ x \in \mathbb{R}^3 : |x| \in (1, 2) \}$ and let $H_0^1(\Omega)$ be defined as the completion of $C_c^\infty(\Omega)$ with respect to the norm $\|\varphi\|_1^2 = \int_\Omega |\nabla \varphi|^2\, dx$. Consider the following PDE for $f \in L^2(\Omega)$: $-\Delta u(x) + |x|^2 u(x) = f(x)$ for $x \in \Omega$, $u(x) = 0$ for $x \in \partial \Omega$. Formulate the PDE in the weak sense, and prove the existence of a solution $u \in H_0^1(\Omega)$.
+\end{problembox}
+
+\begin{problembox}{PDE-022}{Louisiana State University Lsu \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Consider a body in material coordinates described by an open set $B \subset \mathbb{R}^3$. Let $x = \varphi(X, t) = \varphi_t(X)$ be the change from material coordinates $X$ to spatial coordinates $x$, and let $\rho(x, t)$ define the density field in spatial coordinates. Assume conservation of mass holds. Prove that if $\Phi(x, t)$ is smooth and scalar-valued and $\Omega_t = \varphi_t(\Omega)$ is the time evolution of some open $\Omega \subset B$, then
+
+$$
+\frac{d}{dt} \int_{\Omega_t} \Phi(x, t) \rho(x, t)\, dV_x = \int_{\Omega_t} \frac{d}{dt} \Phi(x, t)\, \rho(x, t)\, dV_x.
+$$
+
+Here we denote $\frac{d}{dt} \Phi(x, t) := \frac{\partial}{\partial t} \Phi(\varphi(X, t), t) \big|_{X = \varphi_t^{-1}(x)}$.
+\end{problembox}
+
+\begin{problembox}{PDE-023}{University Of California Irvine Uci \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
+Find the flaw in Riemann's proof of Dirichlet's principle and give examples supporting it.
+\end{problembox}
+
+\begin{problembox}{PDE-024}{University Of California Irvine Uci \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
+Assume $|F''|\le\lambda_1$, the first Dirichlet eigenvalue. If $u_0$ solves the Euler--Lagrange equation for
+
+$$
+I(u)=\int_\Omega\left(\frac12|\nabla u|^2+F(u)\right)dx,
+$$
+
+prove it is a minimum.
+\end{problembox}
+
+\begin{problembox}{PDE-025}{University Of Iowa \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Let $B_1\subset\mathbb R^n$ be the unit ball. Define $H^1(B_1)$ and $H_0^1(B_1)$. For $f\in L^2(B_1)$, define a weak solution of $-\Delta u=f$ in $B_1$ with $u=0$ on $\partial B_1$.
+\end{problembox}
+
+\begin{problembox}{PDE-026}{University Of Iowa \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Prove existence and uniqueness for the weak Dirichlet problem in the preceding question, and prove $\|u\|_{L^2(B_1)}\le C\|f\|_{L^2(B_1)}$.
+\end{problembox}
+
+\begin{problembox}{PDE-027}{University Of Iowa \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+For the heat equation $u_t-u_{xx}=0$ on $\mathbb R\times(0,\infty)$ with $u(x,0)=x_+=\max(x,0)$, prove existence and uniqueness of a solution having at most linear growth in $x$.
+\end{problembox}
+
+\begin{problembox}{PDE-028}{University Of Iowa \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
+Find entropy weak solutions of $u_t+(u^2/2)_x=0$ for each Riemann datum: (i) $u(x,0)=2$ for $x<0$ and $1$ for $x\ge0$; (ii) $u(x,0)=1$ for $x<0$ and $2$ for $x\ge0$.
+\end{problembox}
+
+\begin{problembox}{PDE-029}{University Of Oregon \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Suppose that $\gamma : [0, 1] \to \mathbb{H}_n$ is a unit speed geodesic in hyperbolic space. Consider a non-trivial Jacobi field $J$ along $\gamma$ such that
+
+$$
+g(J(0), \dot{\gamma}(0)) = 0
+$$
+
+show that $g(J, J)$ is not constant along $\gamma$.
+\end{problembox}
+
+\begin{problembox}{PDE-030}{University Of California Irvine Uci \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Consider the boundary value problem
+
+$$
+\varepsilon y''+a(x)y'+b(x)y=0,
+\qquad
+0<x<1,
+$$
+
+$$
+y(0)=y_0,
+\qquad
+y(1)=y_1,
+$$
+
+where $a(x)>0$ for $x\in[0,1]$. Using WKB theory, show that a leading order asymptotic expansion for the solution is given by
+
+$$
+y(x)\sim C_1e^{-\int_0^x (b(s)/a(s))\,ds}
++
+\frac{C_2}{a(x)}
+e^{\int_0^x (b(s)/a(s))\,ds-\frac{1}{\varepsilon}\int_0^x a(s)\,ds},
+$$
+
+where
+
+$$
+C_1=y_1e^{\int_0^1 (b(s)/a(s))\,ds},
+\qquad
+C_2=a(0)(y_0-C_1).
+$$
+\end{problembox}
+
+\begin{problembox}{PDE-031}{University Of California Los Angeles Ucla \textperiodcentered\ 2022 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 11}
+For $f\in C(\mathbb{R})\cap L^1(\mathbb{R})$, define
+
+$$
+u(z)=\frac1{2\pi i}\int_{-\infty}^{\infty}\frac{f(t)}{t-z}\,dt.
+$$
+
+Prove that $u$ is holomorphic off $\mathbb{R}$, tends to $0$ as $|\Im z|\to\infty$, and compute the jump of its boundary values.
+\end{problembox}
+
+\begin{problembox}{PDE-032}{University Of California Los Angeles Ucla \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+On the first quadrant $\Omega=\{\Re z>0,\Im z>0\}$, find and prove uniqueness of a bounded harmonic function with boundary values $0$ on the positive real axis and $1$ on the positive imaginary axis.
+\end{problembox}
+
+\begin{problembox}{PDE-033}{University Of Iowa \textperiodcentered\ 2020 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Find entropy weak solutions of $u_t+(u(1+u))_x=0$ for Riemann data (i) $u_L=1,u_R=2$ and (ii) $u_L=2,u_R=1$.
+\end{problembox}
+
+\begin{problembox}{PDE-034}{University Of Iowa \textperiodcentered\ 2020 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Let $u$ and $v$ solve $w_t-kw_{xx}=1$ on $\mathbb R\times(0,T]$ with bounded continuous initial data $f$ and $g$, respectively, where $f\le g$. Prove $u\le v$ on $\mathbb R\times[0,T]$.
+\end{problembox}
+
+\begin{problembox}{PDE-035}{University Of Southern California Usc \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Consider the following one-dimensional heat equation:
+
+$$
+\begin{cases}
+\partial_t u=\partial_x^2 u, & (t,x)\in(0,+\infty)\times(0,1),\\
+u=0, & (t,x)\in(0,+\infty)\times\{0,1\}.
+\end{cases}
+$$
+
+Find all solutions that have factorized form $u(t,x)=\alpha(t)\,\beta(x)$.
+\end{problembox}
+
+\begin{problembox}{PDE-036}{University Of Southern California Usc \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Suppose $u$ solves the following initial-boundary value problem:
+
+$$
+\begin{cases}
+\partial_t^2 u=\partial_x^2 u-u^3, & (t,x)\in(0,+\infty)\times(0,1),\\
+u=0, & (t,x)\in(0,+\infty)\times\{0,1\},\\
+u(0,x)=u_0(x), & x\in(0,1),\\
+\partial_t u(0,x)=u_1(x), & x\in(0,1),
+\end{cases}
+$$
+
+where $u_0$, $u_1$ are smooth functions.
+
+\textbf{(a)} Find an energy $E(t)$ which is independent of $t$.
+
+\textbf{(b)} Show that $u$ is bounded for all $(t,x)$, namely $|u(t,x)|<C$ for some constant $C$ for all $(t,x)\in(0,\infty)\times(0,1)$.
+\end{problembox}
+
+\begin{problembox}{PDE-037}{University Of Iowa \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Find entropy weak solutions of $u_t+(u(1-u))_x=0$ for Riemann data (i) $u_L=3,u_R=2$ and (ii) $u_L=2,u_R=3$.
+\end{problembox}
+
+\begin{problembox}{PDE-038}{University Of Iowa \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
+Solve $u_{tt}-u_{xx}=0$ on $\mathbb R\times(0,\infty)$ with $u(x,0)=-e^{-x^2}$ and $u_t(x,0)=6xe^{-x^2}$.
+\end{problembox}
+
+\begin{problembox}{PDE-039}{University Of Southern California Usc \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Let $u$ be a classical solution of the following initial boundary value problem:
+
+$$
+u_t=u_{xx}\quad\text{in }(a,b)\times(0,T),
+$$
+
+$$
+u(a,t)=u(b,t)=0,
+$$
+
+$$
+u(x,0)=u_0(x),
+$$
+
+where $u_0$ is a continuous function.
+
+\textbf{(a)} Show that the solutions are unique.
+
+\textbf{(b)} Show that there exists a constant $\alpha>0$ such that
+
+$$
+\|u(\cdot,t)\|_{L^2}^2\le e^{-\alpha t}\|u_0\|_{L^2}^2.
+$$
+\end{problembox}
+
+\begin{problembox}{PDE-040}{University Of California Los Angeles Ucla \textperiodcentered\ 2016 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 12}
+Construct a positive harmonic function on $\mathbb D$ blowing up at $1$, and use it to prove the maximum principle with one exceptional boundary point stated in the source.
+\end{problembox}
+
+\begin{problembox}{PDE-041}{University Of California Los Angeles Ucla \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
+Let $\Omega=\{z:|z|>1,\ \Re z>-2\}$ and let $u$ be bounded harmonic with boundary values $1$ on $|z|=1$ and $0$ on $\Re z=-2$. Determine $u(2)$.
+\end{problembox}
+
+\begin{problembox}{PDE-042}{University Of Oregon \textperiodcentered\ 2011 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 10}
+Use the moving frame method to compute the connection $1$-form and the curvature $2$-form of the metric
+
+$$
+g = h(r)^2\, dr^2 + f(r)^2\, g_{\mathbb{H}^{n-1}},
+$$
+
+where $h(r)$ and $f(r)$ are positive smooth functions and $g_{\mathbb{H}^{n-1}}$ is the hyperbolic metric of constant curvature $-1$. You may assume that $\{\bar{\omega}^i\}$ is a local orthonormal $1$-form frame of $(\mathbb{H}^{n-1}, g_{\mathbb{H}^{n-1}})$.
+\end{problembox}
