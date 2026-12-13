@@ -16,3 +16,210 @@ Let $P:C[a,b]\to C[a,b]$ be given by $Pf(x)=\sum_{i=1}^n f(x_i)\ell_i(x)$, where
 \begin{problembox}{NA-004}{University Of Iowa \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 10}
 Convert $y''+(y')^2+\sin(ty)=1+t$, $t\ge0$, $y(0)=1$, $y'(0)=0$, to a first-order system and develop a numerical method for its solution.
 \end{problembox}
+\begin{problembox}{NA-005}{University Of California Los Angeles Ucla \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Show that for any $f \in L^2(\mathbb{R})$,
+
+$$
+\lim_{n \to \infty} n \iint f(x) f(y)\, e^{-2n|x - y|}\, dx\, dy = \int_{\mathbb{R}} f(x)^2\, dx.
+$$
+\end{problembox}
+
+\begin{problembox}{NA-006}{University Of California Los Angeles Ucla \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Fix $f \in L^2(\mathbb{R})$.
+
+Show that
+
+$$
+\lim_{h \to \infty} \int_{\mathbb{R}} f(x - y)\, h^2 y\, e^{-h|y|}\, dy
+$$
+
+exists and is equal to zero at almost every $x \in \mathbb{R}$.
+\end{problembox}
+\begin{problembox}{NA-007}{Louisiana State University Lsu \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 11}
+Let $1 < p < q < r < \infty$. If $f \in L^p(\mathbb{R})$ and $f \in L^r(\mathbb{R})$, then $f \in L^q(\mathbb{R})$.
+\end{problembox}
+
+\begin{problembox}{NA-008}{Louisiana State University Lsu \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
+Let $\Omega$ be a measure space. Assume that $f \in L^1(\Omega)$ and also $f \in L^\infty(\Omega)$.
+
+\textbf{(a)} Prove that for every $p \in (1, \infty)$, $f \in L^p(\Omega)$.
+
+\textbf{(b)} Prove that $\lim_{p \to \infty} \|f\|_{L^p} = \|f\|_{L^\infty}$.
+\end{problembox}
+
+\begin{problembox}{NA-009}{University Of California Irvine Uci \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Analyze the implicit trapezoidal method
+
+$$
+y_{n+1}=y_n+\frac h2(f(x_n,y_n)+f(x_{n+1},y_{n+1})).
+$$
+\end{problembox}
+
+\begin{problembox}{NA-010}{University Of California Irvine Uci \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+For
+
+$$
+\varepsilon y''+y'-x^\beta y=0,\qquad 0<x<1,\qquad y(0)=y(1)=1,
+$$
+
+where $0<\varepsilon\ll1$ and $\beta>-1$, find a leading order boundary-layer approximation.
+\end{problembox}
+
+\begin{problembox}{NA-011}{University Of California Los Angeles Ucla \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Let $\tau \in \mathbb{R}$ and let $E_\tau \subseteq \mathbb{R}^2$ be the set of all $x = (x_1, x_2) \in \mathbb{R}^2$ for which there exists $C_x > 0$ such that
+
+$$
+|x \cdot \lambda| = |x_1 \lambda_1 + x_2 \lambda_2| \geq \frac{C_x}{|\lambda|^\tau}
+\qquad \text{for all } \lambda = (\lambda_1, \lambda_2) \in \mathbb{Z}^2 \setminus \{0\}.
+$$
+
+Show that $E_\tau$ is a set of full measure in $\mathbb{R}^2$ if $\tau > 1$.
+\end{problembox}
+
+\begin{problembox}{NA-012}{University Of Oklahoma Ou \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 10}
+Let $(\Omega, \mathcal{F}, \mu)$ be a measure space with $\mu(\Omega) = 1$, and suppose that there is an algebra $\mathcal{A} \subset \mathcal{F}$ such that $\sigma(\mathcal{A}) = \mathcal{F}$. Prove that for every $A \in \mathcal{F}$ and every $\epsilon > 0$ there exists $A_\epsilon \in \mathcal{A}$ such that $\mu(A \triangle A_\epsilon) \le \epsilon$.
+
+[10 points]
+\end{problembox}
+
+\begin{problembox}{NA-013}{University Of California Irvine Uci \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Numerical ODE problem.
+
+Consider a linear multistep scheme of the form
+
+$$
+w_{n+1}=a_1w_n+a_2w_{n-1}+h\bigl(b_0f(t_{n+1},w_{n+1})+b_1f(t_n,w_n)\bigr),
+\qquad n\ge 1,
+$$
+
+$$
+w_1=y_1,
+\qquad
+w_0=y_0,
+$$
+
+for solving the ODE
+
+$$
+y'=f(t,y),
+\qquad
+0<t\le T,
+\qquad
+y(0)=y_0.
+$$
+
+Here, $h=T/N$ is the time step, $N$ is the total number of time steps, $t_n=nh$, and $w_n$ is the numerical approximation to $y(t)$ at $t=t_n$.
+
+\textbf{(a)} Find the equation for the error $e_n=y_n-w_n$, that describes how the error propagates in time, and describe the meaning of each of the terms in the equation.
+
+\textbf{(b)} What is the highest order of accuracy this method can attain? Determine the coefficients $a_1,a_2,b_0,b_1$ that make the scheme reach this order of accuracy, assuming $y_1$ is a sufficiently accurate approximation of $y(h)$. Hint: The scheme is $p$th order accurate if the test functions $y(t)=1,t,t^2,\dots,t^p$, and $f(t,y(t))=0,1,2t,\dots,pt^{p-1}$ satisfy the scheme exactly with $h=1$.
+
+\textbf{(c)} How do you determine if the method is stable? Hint: Do not forget that this is a multistep method.
+
+\textbf{(d)} Define A-stability for a numerical scheme for first order ODEs. Is the optimally accurate scheme you found A-stable?
+\end{problembox}
+
+\begin{problembox}{NA-014}{University Of Iowa \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+For the compact sets $K_n$ and functions $f_n$ defined in the source, prove $K_n$ is compact and $\mathbb C\setminus K_n$ is connected; use Runge's theorem to obtain polynomials $p_n$ with $\|p_n-f_n\|_{K_n}\le1/n$; prove $p_n(0)\to1$ and $p_n(z)\to0$ for every fixed $z\ne0$.
+\end{problembox}
+
+\begin{problembox}{NA-015}{University Of Oklahoma Ou \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
+Let $(\Omega, \mathcal{F}, \mu)$ be a measure space with $\mu(\Omega) = 1$, and suppose that there is an algebra $\mathcal{F}_0 \subset \mathcal{F}$ such that $\sigma(\mathcal{F}_0) = \mathcal{F}$. Prove that for every $A \in \mathcal{F}$ and every $\epsilon > 0$ there exists $A_\epsilon \in \mathcal{F}_0$ such that $\mu(A \triangle A_\epsilon) \le \epsilon$.
+
+[10 points]
+\end{problembox}
+
+\begin{problembox}{NA-016}{University Of Oklahoma Ou \textperiodcentered\ 2022 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Let $f : [0, 1] \to \mathbb{R}$ be a differentiable function, whose derivative $f'$ is continuous on $[0, 1]$. Given $\varepsilon > 0$, prove that there exists a polynomial $p$ such that
+$$
+\|f - p\|_{\infty} + \|f' - p'\|_{\infty} < \varepsilon.
+$$
+\end{problembox}
+
+\begin{problembox}{NA-017}{University Of California Los Angeles Ucla \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 12}
+Let $f$ be holomorphic on $|z|<2$ with $|f|<1$, under the interpolation hypotheses printed in the source. Prove $|f(0)|\leq1/16$ and construct an extremal function attaining equality.
+\end{problembox}
+
+\begin{problembox}{NA-018}{University Of Iowa \textperiodcentered\ 2020 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Explain the Runge phenomenon for equally spaced interpolation of $f(x)=1/(1+x^2)$ on $[-5,5]$. Explain how another choice of interpolation points can prevent it.
+\end{problembox}
+
+\begin{problembox}{NA-019}{University Of Iowa \textperiodcentered\ 2020 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Use composite Simpson quadrature with five function values to estimate $\int_0^1 e^x/(1+x)\,dx$. State its asymptotic error order and name a quadrature method with a faster asymptotic rate.
+\end{problembox}
+
+\begin{problembox}{NA-020}{University Of Iowa \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Determine whether there exists a function holomorphic on a neighborhood of the closed unit disk such that $f(1/n)=1/(n+2)$ for every $n\ge1$.
+\end{problembox}
+
+\begin{problembox}{NA-021}{University Of Oklahoma Ou \textperiodcentered\ 2017 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+\textbf{a.} State Orthogonal Projection Theorem in Hilbert Space.
+
+\textbf{b.} Let $M$ be a subspace of a a Hilbert space $V$. Let $x$ be in $V$. Prove that if $y$ is in the subspace $M$, then $(x - y) \perp M$ if and only if $y$ is the unique point in $M$ closest to $x$, that is, $y$ \textbf{is the “best approximation” to} $x$ \textbf{in} $M$.
+
+\textbf{c.} State Riesz Representation Theorem in Hilbert Space.
+
+\textbf{d.} Let $f$ be a linear functional on a Hilbert space $V$, $M = \{x \in V \mid f(x) = 0\}$, and $M \neq V$. Let $x \in V \setminus M$ and $x^\perp$ be its component orthogonal to $M$. Find an explicitly constant $c$ so that
+
+$$
+x - c x^\perp \text{ is orthogonal to } x^\perp .
+$$
+\end{problembox}
+
+\begin{problembox}{NA-022}{University Of Iowa \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Explain why the standard quadratic formula can lose accuracy when $b^2\gg|ac|$ while computing the smaller root of $ax^2+bx+c=0$. Give a numerically stable alternative.
+\end{problembox}
+
+\begin{problembox}{NA-023}{University Of Iowa \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Explain the Runge phenomenon for equally spaced interpolation of $1/(1+x^2)$ on $[-5,5]$, and explain how a different node distribution can prevent it.
+\end{problembox}
+
+\begin{problembox}{NA-024}{University Of Iowa \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Use Simpson's rule with five function values to estimate $\int_0^1 e^x/(1+x)\,dx$. State the asymptotic order of composite Simpson error and name a faster-converging quadrature method.
+\end{problembox}
+
+\begin{problembox}{NA-025}{Louisiana State University Lsu \textperiodcentered\ 2007 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Show that every real valued bounded Lebesgue measurable function on $\mathbb{R}$ is a uniform limit of simple functions.
+\end{problembox}
+
+\begin{problembox}{NA-026}{University Of Oregon \textperiodcentered\ 2007 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Let $\mu$ be a positive measure on $X$. Prove that for $0 < r < p < s < \infty$, if $f \in L^r(\mu) \cap L^s(\mu)$ then $f \in L^p(\mu)$, and prove the corresponding interpolation inequality.
+\end{problembox}
+
+\begin{problembox}{NA-027}{Louisiana State University Lsu \textperiodcentered\ 2006 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Let $C_{0,0}[0, 1]$ be the space of all continuous real functions $f$ on the interval $[0, 1]$ satisfying $f(0) = f(1) = 0$. Let $P_{0,0}$ be the subspace of polynomials in $C_{0,0}[0, 1]$. Show that $P_{0,0}$ is dense in $C_{0,0}[0, 1]$ in the sup norm.
+\end{problembox}
+
+\begin{problembox}{NA-028}{Louisiana State University Lsu \textperiodcentered\ 2006 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 10}
+Suppose $1 < p < q < r < \infty$. Show that $L^p(\mathbb{R}) \cap L^r(\mathbb{R}) \subset L^q(\mathbb{R})$.
+\end{problembox}
+
+\begin{problembox}{NA-029}{Louisiana State University Lsu \textperiodcentered\ 2005 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Let $1 < p < q < r < \infty$. If $f \in L^p(\mathbb{R}) \cap L^r(\mathbb{R})$, prove that $f \in L^q(\mathbb{R})$.
+\end{problembox}
+
+\begin{problembox}{NA-030}{University Of California Los Angeles Ucla \textperiodcentered\ 2005 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Prove the degree-two Lagrange interpolation theorem for three distinct real nodes.
+\end{problembox}
+
+\begin{problembox}{NA-031}{Louisiana State University Lsu \textperiodcentered\ 2004 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Prove the following lemma, which finds uses in various approximation results: suppose $f$ and $g$ are continuous nonnegative functions on $[a, b]$, $-\infty < a, b < \infty$. Let $Z(f) = \{ x \in [a, b] : f(x) = 0 \}$ be the set of zeroes of $f$. Suppose $Z(g) \subset Z(f)$. Then, for each $\varepsilon > 0$, there exists a constant $M > 0$ such that $f(x) \le \varepsilon + M g(x)$ for all $x \in [a, b]$.
+
+(Hint: use the fact that $[a, b]$ is compact.)
+\end{problembox}
+
+\begin{problembox}{NA-032}{Louisiana State University Lsu \textperiodcentered\ 2003 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+If $f \in L^p \cap L^r$ where $1 \le p < r \le \infty$, then $f \in L^s$ for any $s \in [p, r]$.
+\end{problembox}
+
+\begin{problembox}{NA-033}{Louisiana State University Lsu \textperiodcentered\ 2003 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 16}
+Show that any continuous function $f \in C([0, 1] \times [0, 1])$ can be approximated uniformly by functions of the form $\varphi(x, y) = \sum_{j=1}^k g_j(x) h_j(y)$ for some $k$ with $g_j, h_j \in C[0, 1]$ for all $j$.
+\end{problembox}
+
+\begin{problembox}{NA-034}{University Of California Los Angeles Ucla \textperiodcentered\ 2003 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Prove the regular-measure approximation assertion for finite unions of dyadic squares stated in the source.
+\end{problembox}
+
+\begin{problembox}{NA-035}{Louisiana State University Lsu \textperiodcentered\ 2002 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 11}
+Let $P(x)$ be a polynomial with real coefficients. Without referring to any version of the Weierstrass theorem, prove that for any $\varepsilon > 0$ there exists a polynomial $R(x)$ with rational coefficients such that $\sup_{0 \le x \le 1} |P(x) - R(x)| < \varepsilon$.
+\end{problembox}
