@@ -118,3 +118,330 @@ Show that there exists a non-negative integer $m$ such that for any $n \ge 1$ an
 
 Let $S_n = \sum_{k=1}^{n} X_k X_{k+1}$. Show that $(S_n / n)_{n \ge 1}$ converges in probability towards a limit that you will identify.
 \end{problembox}
+\begin{problembox}{PS-012}{University Of Oregon \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Compute the greatest common divisor of $5 + i$ and $13$ in the ring $\mathbb{Z}[i]$ of Gaussian numbers.
+\end{problembox}
+
+\begin{problembox}{PS-013}{University Of Oklahoma Ou \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Let $(\Omega, \mathcal{F}, \mu)$ be a measure space with $\mu(\Omega) = 1$, and let $\mathcal{G} \subset \mathcal{F}$ be a sub-$\sigma$-algebra. The restriction of $\mu$ to $\mathcal{G}$ is a measure on $(\Omega, \mathcal{G})$. To make clear the measure space involved let $L_p^{\mathcal{F}}$ and $L_p^{\mathcal{G}}$ denote the $L_p$-spaces corresponding to $(\Omega, \mathcal{F}, \mu)$ and $(\Omega, \mathcal{G}, \mu)$, respectively. It is known (as we showed in class) that for every $f \in L_1^{\mathcal{F}}$ there exists $f^* \in L_1^{\mathcal{G}}$ such that
+
+- $\|f^*\|_1 \le \|f\|_1$ i.e. $\int_\Omega |f^*(\omega)|\,\mu(d\omega) \le \int_\Omega |f(\omega)|\,\mu(d\omega)$
+
+- $\int_\Omega f(\omega) g(\omega)\,\mu(d\omega) = \int_\Omega f^*(\omega) g(\omega)\,\mu(d\omega)$ for all $g \in L_\infty^{\mathcal{G}}$,
+
+Prove that if $f \in L_2^{\mathcal{F}}$, then
+
+\textbf{(a)} $f^* \in L_2^{\mathcal{G}}$, and $\|f^*\|_2 \le \|f\|_2$.
+
+\textbf{(b)} $f - f^* \perp L_2^{\mathcal{G}}$, i.e. the inner product (taken in $L_2^{\mathcal{F}}$) of $f - f^*$ and every $h \in L_2^{\mathcal{G}}$ vanishes.
+
+[10 points]
+\end{problembox}
+
+\begin{problembox}{PS-014}{University Of California Los Angeles Ucla \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+For $z_1,z_2\in\mathbb{D}$ set
+
+$$
+\Delta(z_1,z_2)=\left|\frac{z_1-z_2}{1-\overline{z_1}z_2}\right|.
+$$
+
+Prove invariance under disk automorphisms, prove $\Delta(f(z_1),f(z_2))\leq\Delta(z_1,z_2)$ for holomorphic $f:\mathbb{D}\to\mathbb{D}$, and characterize equality.
+\end{problembox}
+
+\begin{problembox}{PS-015}{Harvard University \textperiodcentered\ 2022 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Soient $X_{1}, X_{2}, X_{3}, \ldots$ des variables aléatoires indépendantes et identiquement distribuées, d'espérance finie $\mu$ et de variance finie non nulle. Posons
+
+$$
+\overline{X_{n}} = \frac{1}{n}\left(X_{1} + \cdots + X_{n}\right)
+$$
+
+Utiliser l'inégalité de Tchebychev pour montrer que $\overline{X_{n}}$ converge en probabilité vers $\mu$ lorsque $n \to \infty$.
+\end{problembox}
+
+\begin{problembox}{PS-016}{University Of California Irvine Uci \textperiodcentered\ 2022 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Suppose that $(X,\mathcal B,\mu)$ is a probability space and $\mathcal C$ is a $\sigma$-subalgebra of $\mathcal B$. Further suppose that $f\in L^1(X,\mathcal B,\mu)$.
+
+(a). Prove that there is a unique $g\in L^1(X,\mathcal C,\mu)$ such that $\int_A fd\mu=\int_Ag d\mu$ for all $A\in\mathcal C$.
+
+(b). Suppose that $f=\chi_B$ for some $B\in\mathcal B$ and that $\mathcal C=\{\emptyset, C, C^c,X\}$ for some $C\in\mathcal B$ with $\mu(C)\in(0,1)$. Write an explicit formula for the function $g$ from part (a) in this case. Make sure to justify your answer.
+\end{problembox}
+
+\begin{problembox}{PS-017}{Harvard University \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 14}
+Soient $U$ et $V$ deux variables aléatoires. On dit que $U$ et $V$ sont non corrélées si $\operatorname{Cov}(U,V) = \mathbb{E}[UV] - \mathbb{E}[U]\mathbb{E}[V] = 0$.
+
+\textbf{(a)}
+
+Est-il vrai que si $U$ et $V$ sont non corrélées, alors $U$ et $V$ sont indépendantes ? Le démontrer ou donner un contre-exemple.
+
+\textbf{(b)}
+
+Supposons que $X$ et $Y$ suivent la loi normale bivariée de densité
+
+$$
+f(x,y) = \frac{1}{2\pi} \frac{1}{\sqrt{1-\rho^{2}}} e^{-\frac{x^{2} - 2\rho x y + y^{2}}{2(1-\rho^{2})}}
+$$
+
+où $0 < \rho < 1$ est un paramètre. Posons $U = X + aY$ et $V = X + bY$ avec $a, b \neq 0$.
+
+Déterminer la condition pour laquelle $\operatorname{Cov}(U,V) = 0$. Dans ce cas, montrer que $U$ et $V$ sont indépendantes (on ne peut pas se contenter de citer un théorème).
+\end{problembox}
+
+\begin{problembox}{PS-018}{University Of Oregon \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Let $a \wedge b := \min\{a, b\}$. For random variables $X, Y$ (defined on the same probability space), let
+
+$$
+\rho(X, Y) := \mathbb{E}\big( |X - Y| \wedge 1 \big).
+$$
+
+For sequences $\{(X_n, Y_n)\}$, where $X_n$ and $Y_n$ are defined on the same probability space, show that $\lim_{n \to \infty} \rho(X_n, Y_n) = 0$ if and only if $X_n - Y_n \to 0$ in probability.
+\end{problembox}
+
+\begin{problembox}{PS-019}{University Of Oregon \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Let $\{Z_{n,k}\}$ be i.i.d. non-negative, integer-valued random variables with $\mathbb{E}(Z_{n,k}) = \mu$. Define, recursively,
+
+$$
+X_n = \sum_{k=1}^{X_{n-1}} Z_{n,k}.
+$$
+
+Note $\{X_n\}$ is a branching process with average number of offspring per individual equal to $\mu$. Show that $\frac{X_n}{\mu^n}$ converges to a finite limit (possibly random) as $n \to \infty$ almost surely.
+\end{problembox}
+
+\begin{problembox}{PS-020}{University Of Oregon \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
+Suppose that $\{X_n\}$ is the Markov chain on $\{0, 1, \dots\}$ which satisfies, for $k \ge 1$,
+
+$$
+P(k, k+1) = 1 - P(k, k-1) = p < \frac{1}{2}, \qquad \text{and} \qquad P(0, 0) = 1 - p = 1 - P(0, 1).
+$$
+
+(Informally, $\{X_n\}$ is a nearest-neighbor walk on $\mathbb{N}$ which moves up with probability $p$ and down with probability $1 - p$.)
+
+Show that $\mathbb{E}_0(\tau_0) < \infty$, where $\tau_0 = \min\{n \ge 1 : X_n = 0\}$.
+\end{problembox}
+
+\begin{problembox}{PS-021}{University Of Oregon \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Let $(B_t)_{t \ge 0}$ be standard Brownian motion with $B_0 = 0$. Let $\tau := \inf\{t \ge 0 : B_t \notin (a, b)\}$, for $a < 0 < b$. Let
+
+$$
+M_t = B_t^3 - 3 \int_0^t B_u\, du.
+$$
+
+Show that $(M_t)_{t \ge 0}$ is a martingale, and find an expression (in terms of $a, b$ only) for $\mathbb{E}\left[ \int_0^\tau B_u\, du \right]$. You may find useful that $P(B_\tau = a) = \frac{b}{b - a}$, and may use the fact that $\mathbb{E}[\tau] < \infty$ without proof. State carefully any optional stopping theorem you apply, and show the conditions are satisfied.
+\end{problembox}
+
+\begin{problembox}{PS-022}{University Of Oregon \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Let $(X_n)_{n \ge 0}$ be an irreducible Markov chain on an infinite state space $S$ with transition matrix $P$, and for an arbitrary subset $F$ of $S$ let $\tau_F = \inf\{n \ge 0 : X_n \in F\}$ be the first hitting time of $F$. Fix finite disjoint subsets $A$ and $B$ of $S$ and let $H$ be the set of functions $h : S \to \mathbb{R}$ that solve the following system of equations:
+
+$$
+Ph(x) = h(x) \text{ for } x \notin A \cup B, \qquad h(x) = 1 \text{ for } x \in A, \qquad h(x) = 0 \text{ for } x \in B.
+$$
+
+\textbf{(a)} Show that $h_{A,B}(x) = P_x\{\tau_A < \tau_B\}$ is in $H$.
+
+\textbf{(b)} Show that if the chain is transient, then $h_{A,B}$ is not the only member of $H$, by explicitly constructing other solutions. Hint: consider the function $e(x) = P_x\{\tau_{A \cup B} = \infty\}$.
+\end{problembox}
+
+\begin{problembox}{PS-023}{University Of Oregon \textperiodcentered\ 2021 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Let $(B_t)_{t \ge 0}$ be a standard Brownian motion, and define $W_t = t\, B_{1/t}$ (with $W_0 = 0$). Show that $(W_t)_{t \ge 0}$ is also a standard Brownian motion.
+\end{problembox}
+
+\begin{problembox}{PS-024}{Harvard University \textperiodcentered\ 2020 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 14}
+La loi faible des grands nombres affirme l'énoncé suivant : soient $X_{1}, X_{2}, \ldots, X_{n}$ des variables aléatoires indépendantes telles que $|\mu_{j}| = |\mathbb{E} X_{j}| \leq 1$ et $\mathbb{E}(X_{j} - \mu_{j})^{2} = V_{j} \leq 1$. Posons $S_{n} = X_{1} + \ldots + X_{n}$. Alors pour tout $\varepsilon > 0$
+
+$$
+\lim_{n \to \infty} \mathbb{P}\left(\left|\frac{S_{n} - \sum_{j} \mu_{j}}{n}\right| > \varepsilon\right) = 0 \qquad (+)
+$$
+
+Supposons maintenant que l'on ne connaisse pas l'indépendance de la suite $X_{1}, X_{2}, \ldots, X_{n}$, mais que l'on sache qu'il existe une fonction $g : \{0\} \cup \mathbb{N} \to \mathbb{R}$ avec $\lim_{k \to \infty} g(k) = 0$ telle que pour tous $j \geq i$
+
+$$
+\mathbb{E} X_{i} X_{j} = g(j-i)
+$$
+
+Autrement dit, les fonctions de corrélation s'annulent asymptotiquement.
+
+La conclusion $(+)$ reste-t-elle valable ? Donner un contre-exemple ou démontrer la réponse.
+\end{problembox}
+
+\begin{problembox}{PS-025}{University Of Oklahoma Ou \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
+Let $(X, \mathcal{M}, \mu)$ be a $\sigma$-finite measure space, let $\mathcal{N}$ be a sub-$\sigma$-algebra of $\mathcal{M}$, and let $\nu$ be the restriction of $\mu$ to $\mathcal{N}$. Given a $\mu$-integrable function $f$, show that there exists a $\mathcal{N}$-measurable function $f_0$ satisfying
+
+$$
+\int_X f g\, d\mu = \int_X f_0\, g\, d\nu
+$$
+
+for every $\mathcal{N}$-measurable function $g$ such that $fg$ is integrable.
+\end{problembox}
+
+\begin{problembox}{PS-026}{University Of Oregon \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
+Construct a sequence of random variables $\{X_n\}$ and $X$ so that $X_n \to X$ in probability, but $X_n$ does not converge to $X$ almost surely.
+\end{problembox}
+
+\begin{problembox}{PS-027}{University Of Oregon \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Suppose that $\{X_n\}$ is an irreducible Markov chain on a countable set $S$. Suppose that for some $x_0$ and a non-negative function $f : S \to (0, \infty)$ there is a constant $0 < \alpha < 1$ satisfying
+
+$$
+\mathbb{E}_x[f(X_1)] \le \alpha f(x) \quad \text{for all } x \neq x_0.
+$$
+
+Suppose further that $f(x_0) \le f(x)$ for all $x$. Show that $\{X_n\}$ is positive recurrent.
+\end{problembox}
+
+\begin{problembox}{PS-028}{University Of Oregon \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Let $\{B_t\}$ be a Brownian motion in $\mathbb{R}^2$, started at $x$ with $r < |x| < R$. Let $\tau$ be the first hitting time on the boundary of the annulus of radii $r$ and $R$.
+
+\textbf{(i)} Find $P_x(B_\tau \in S_r)$, where $S_r$ is the circle of radius $r$.
+
+Hint: consider the process $M_t = \log |B_t|$.
+
+\textbf{(ii)} Show that two-dimensional Brownian motion does not hit points, almost surely.
+\end{problembox}
+
+\begin{problembox}{PS-029}{University Of Oregon \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Let $\{X_n\}$ be the nearest neighbor walk on $\{0, 1, \dots\}$ with $P(k, k-1) = q > P(k, k+1) = p$ for $k > 0$. Also, $P(0, 0) = q$. Find $\mathbb{E}_0[T_0]$, where $T_0 = \min\{n \ge 1 : X_n = 0\}$.
+\end{problembox}
+
+\begin{problembox}{PS-030}{University Of Oregon \textperiodcentered\ 2019 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Let $\{B_t\}$ be a standard Brownian motion. Show that $\sup_s B_s = \infty$, almost surely.
+\end{problembox}
+
+\begin{problembox}{PS-031}{University Of Oklahoma Ou \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Let $(X, \mathcal{M}, \mu)$ be a measure space with $\mu(X) < \infty$. Let $\mathcal{N} \subseteq \mathcal{M}$ be a $\sigma$-algebra of subsets of $X$, and let $\nu$ be the restriction of $\mu$ to $\mathcal{N}$. Suppose that $f : X \to \mathbb{R}$ is nonnegative, $\mathcal{M}$-measurable and $\mu$-integrable. Prove that there exists a nonnegative function $g : X \to \mathbb{R}$ which is $\mathcal{N}$-measurable, $\nu$-integrable and such that
+
+$$
+\int_E g\, d\nu = \int_E f\, d\mu
+$$
+
+for all $E \in \mathcal{N}$.
+\end{problembox}
+
+\begin{problembox}{PS-032}{University Of Oregon \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Suppose $(X_n)$ is a sequence of real-valued random variables which converges in probability. If $f : \mathbb{R} \to \mathbb{R}$ is a continuous function, show that $f(X_n)$ also converges in probability.
+\end{problembox}
+
+\begin{problembox}{PS-033}{University Of Oregon \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
+Suppose $(X_n)_{n \in \mathbb{N}}$ is adapted to the filtration $\mathbb{F} = (\mathcal{F}_n)$, each $X_n$ is integrable, and define
+
+$$
+\widehat{X}_n = \frac{1}{n + 1} \big( X_0 + \dots + X_n \big).
+$$
+
+Show that if $\mathbb{E}_n[X_{n+1}] = \widehat{X}_n$, then $\widehat{X}_n$ is an $\mathbb{F}$-martingale.
+\end{problembox}
+
+\begin{problembox}{PS-034}{University Of Oregon \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Suppose $X = (X_n)$ is adapted and integrable. Show that there exists a martingale $M$ and a predictable process $A$ such that $M_0 = A_0 = 0$ and
+
+$$
+X_n = X_0 + M_n + A_n.
+$$
+
+Show that this decomposition is unique up to equivalence (that is $M_n$ and $A_n$ are unique almost surely).
+\end{problembox}
+
+\begin{problembox}{PS-035}{University Of Oregon \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Suppose $X = (X_n)$ is an $L^1$-bounded martingale. Write $X_n = X_n^+ - X_n^-$ where $X_n^+$ and $X_n^-$ are non-negative. Show that $X^+ = (X_n^+)$ is a submartingale and that
+
+$$
+Y_n = \lim_m \mathbb{E}_n[X_{n+m}^+]
+$$
+
+defines a positive $L^1$-bounded martingale $Y$.
+\end{problembox}
+
+\begin{problembox}{PS-036}{University Of Oregon \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Fix $s > 1$. Suppose $\{N_p : p \text{ prime}\}$ is an independency of non-negative integer valued random variables with
+
+$$
+P\{N_p = n\} = p^{-ns} \big( 1 - p^{-s} \big).
+$$
+
+Show that $\prod_p p^{N_p}$ is almost surely finite.
+\end{problembox}
+
+\begin{problembox}{PS-037}{University Of Oregon \textperiodcentered\ 2017 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Given a probability space $(\Omega, \mathcal{H}, P)$, and a sub-sigma algebra $\mathcal{F} \subset \mathcal{H}$.
+
+\textbf{(a)} What does it mean for $P_{\mathcal{F}}$ to have a regular version? Be precise and define all relevant terms.
+
+\textbf{(b)} Suppose $P_{\mathcal{F}}$ has a regular version $Q$ and $X$ is a real-valued random variable in $L^1$. Show that a version of $\mathbb{E}_{\mathcal{F}}[X]$ is given by
+
+$$
+\omega \mapsto \int_{\Omega} X(\omega')\, Q_{\omega}(d\omega').
+$$
+\end{problembox}
+
+\begin{problembox}{PS-038}{University Of Oregon \textperiodcentered\ 2017 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Let $T = \mathbb{N}$ and suppose $F$ is a bounded predictable process with respect to the filtration $\mathbb{F}$. Show that if $M$ is a martingale with respect to $\mathbb{F}$ then so too is the martingale transform $X = \int F\, dM$, i.e. $X_n = \sum_{k=1}^{n} F_k (M_k - M_{k-1})$.
+\end{problembox}
+
+\begin{problembox}{PS-039}{University Of Oregon \textperiodcentered\ 2017 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Let $X$ be a martingale and $\zeta$ a stopping time. Show that $\widehat{X} = (X_{t \wedge \zeta})$ is a martingale.
+\end{problembox}
+
+\begin{problembox}{PS-040}{University Of Oregon \textperiodcentered\ 2017 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Let $W = (W_t)$ be a standard Wiener process.
+
+\textbf{(a)} Show that $W_t^2 - t$ is a martingale.
+
+\textbf{(b)} Let $T_a = \inf\{ t > 0 : |W_t| \ge a \}$. Compute $\mathbb{E}[T_a]$.
+\end{problembox}
+
+\begin{problembox}{PS-041}{University Of California Los Angeles Ucla \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
+For $u\in L^2(\mathbb R)$ define the Gaussian transform $U(x,\xi)$ from the source. Prove the stated weighted $L^2$ identity and determine the constant explicitly.
+\end{problembox}
+
+\begin{problembox}{PS-042}{University Of Oregon \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Let $B_1, B_2, \dots$ be Bernoulli random variables (not necessarily identically distributed).
+
+\textbf{(a)} Show that $\sum_n \mathbb{E}[B_n] < \infty$ implies $\sum_n B_n < \infty$ almost surely.
+
+\textbf{(b)} Show that if the $(B_n)$ are pairwise independent then $\sum_n \mathbb{E}[B_n] = +\infty$ implies $\sum_n B_n = +\infty$ almost surely.
+\end{problembox}
+
+\begin{problembox}{PS-043}{University Of Oregon \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+\textbf{(a)} Prove that convergence in $L^2$ implies convergence in probability.
+
+\textbf{(b)} Suppose $(X_n)$ is a sequence of identically distributed, pairwise independent random variables with finite mean $a$ and finite variance $b$. Show that $\frac{1}{n}(X_1 + \dots + X_n)$ converges to $\mathbb{E}[X_n] = a$ in probability.
+\end{problembox}
+
+\begin{problembox}{PS-044}{University Of Oregon \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
+Let $X : [0, 1] \to [0, 1]$ be given by
+
+$$
+X(t) = \begin{cases} 2t & \text{if } t < 1/2, \\ 1/2 & \text{if } t \ge 1/2. \end{cases}
+$$
+
+Assume that $[0, 1]$ is equipped with the Borel $\sigma$-algebra and $P$ is Lebesgue measure.
+
+\textbf{(a)} Describe $\sigma(X)$. (An explicit description of a $p$-system which generates $\sigma(X)$ is acceptable.)
+
+\textbf{(b)} Let $Y(t) = t^2$ defined on $[0, 1]$. Compute $\mathbb{E}_{\sigma(X)}[Y]$ and prove your answer is a version of (i.e. almost surely) the conditional expectation.
+\end{problembox}
+
+\begin{problembox}{PS-045}{University Of Oregon \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Let $K$ be a probability transition kernel from measurable spaces $(D, \mathcal{D})$ into $(E, \mathcal{E})$, and suppose $\mu$ is a measure on $(D, \mathcal{D})$. Let $X$ and $Y$ be random variables in $(D, \mathcal{D})$ and $(E, \mathcal{E})$ respectively, with joint density given by $\pi(dx, dy) = \mu(dx) K(x, dy)$. Show that a version of the conditional probability of $Y$ given $\mathcal{F} = \sigma(X)$ is given by $K(X, B)$ where $B \in \mathcal{E}$.
+\end{problembox}
+
+\begin{problembox}{PS-046}{University Of Oregon \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Let $W = (W_t)_{t \in \mathbb{R}_+}$ be a continuous process with respect to the filtration $\mathbb{F}$. Show that if
+
+$$
+M_t = \exp\left( r W_t - \frac{1}{2} r^2 t \right), \qquad t \in \mathbb{R}_+,
+$$
+
+is an $\mathbb{F}$-martingale, then $W$ is a Wiener process.
+\end{problembox}
+
+\begin{problembox}{PS-047}{University Of Wisconsin Madison Uw Madison \textperiodcentered\ 2010 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+Prove or disprove: There is a $\emptyset'$-partial computable function $f$ such that for any index $e$, if $\lim_{s}\varphi_{e}(-,s)$ is the characteristic function of a c.e. set $S$, then $S=W_{f(e)}$.
+
+In this problem $\{\varphi_{e}\}_{e\in\omega}$ is the standard uniformly computable enumeration of all partial computable functions of two variables.
+\end{problembox}
+
+\begin{problembox}{PS-048}{University Of California Los Angeles Ucla \textperiodcentered\ 2002 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
+For probability space $(X,\mu)$, prove
+
+$$
+\lim_{p\downarrow0}\left(\int|f|^p\,d\mu\right)^{1/p}=\exp\int\log|f|\,d\mu.
+$$
+\end{problembox}
