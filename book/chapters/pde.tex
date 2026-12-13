@@ -1,0 +1,117 @@
+\chapter{Partial Differential Equations}
+% 9 exercises from batch 1 (first 50 US exams).
+
+\begin{exercise}
+Let $f(x,t)$, $g(x)$, and $h(x)$ be bounded and smooth functions of their arguments, with $g(0) = g(1) = h(0) = h(1) = 0$.
+
+For any finite constant $c \in \mathbb{R}$ and any non-negative constant $d \in \mathbb{R}$, prove that there is at most one solution $u \in C^2([0,1] \times [0, \infty))$ to the following problem
+
+$$
+\begin{cases} u_{tt} - u_{xx} + c u_t + d u = f(x, t), & x \in (0,1),\; t > 0, \\ u(0, t) = u(1, t) = 0, & t > 0, \\ u(x, 0) = g(x),\; u_t(x, 0) = h(x), & x \in (0,1). \end{cases}
+$$
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-71}}
+
+\begin{exercise}
+Assume that $u \in C^{2,1}((0, \pi) \times (0, \infty))$ solves
+
+$$
+\begin{cases} u_t - u_{xx} = a u, & x \in (0, \pi),\; t > 0, \\ u(0, t) = u(\pi, t) = 0, & t > 0, \\ u(x, 0) = f(x), & x \in (0, \pi), \end{cases}
+$$
+
+where $a < 1$ is a constant, and $f(x) \in C_0^{\infty}(0, \pi)$, that is, $f(x)$ has compact support in $(0, \pi)$.
+
+Prove that
+
+$$
+\lim_{t \to \infty} \| u(\cdot, t) \|_{L^2([0, \pi])} = 0.
+$$
+
+(Hint: it is possible to use the separation of variables method.)
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-71}}
+
+\begin{exercise}
+Let $\Omega \subset \mathbb{R}^3$ be bounded and open. Consider the following PDE in the weak sense: $\nabla \cdot A(x) \nabla u(x) + \lambda u(x) = f(x)$ for $f \in L^2(\Omega)$ where $A(x) \in \mathbb{R}^{3 \times 3}$ is self-adjoint, positive-definite, and bounded. Show there exists a weak solution $u \in H^1_{A, 0}(\Omega)$, which is the closure of $C_c^\infty(\Omega)$ with respect to the norm $\|\psi\|^2 := \int_\Omega \nabla \psi(x) \cdot A(x) \nabla \psi(x)\, dx$, for all $\lambda$ (with at most countably many exceptions).
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 9. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-41}}
+
+\begin{exercise}
+Let $\mathbb{D} = \{z \in \mathbb{C} : |z| < 1\}$ be the unit disc, and let $\mathcal{D}$ be the space of functions $f$ holomorphic in $\mathbb{D}$ such that
+
+$$
+|f(0)|^2 + \frac{1}{\pi} \int_{\mathbb{D}} |f'(z)|^2\, dx\, dy < \infty \qquad (z = x + iy),
+$$
+
+equipped with the inner product
+
+$$
+(f, g) = f(0)\, \overline{g(0)} + \frac{1}{\pi} \int_{\mathbb{D}} f'(z)\, \overline{g'(z)}\, dx\, dy.
+$$
+
+Show that $\mathcal{D}$ is a Hilbert space, that for each $a \in \mathbb{D}$ the map $f \mapsto f(a)$ is a continuous linear functional on $\mathcal{D}$, and find an explicit function $K_a \in \mathcal{D}$ such that $f(a) = (f, K_a)$ for all $f \in \mathcal{D}$.
+\end{exercise}
+\source{University Of California Los Angeles Ucla, 2026, specialty exam, problem 9. \url{https://docmathdz.dev/topics/us-university-of-california-los-angeles-ucla-2026-specialty-21}}
+
+\begin{exercise}
+Prove continuity, decay, and differentiability properties of the Laplace transform stated in the source.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-22}}
+
+\begin{exercise}
+Assume that $f(x) \in C^1(\mathbb{R})$ is a uniformly bounded function with bounded and continuous first-order derivative. Consider the initial value problem
+
+$$
+\begin{cases} u_t + u\, u_x = -3u, & x \in \mathbb{R},\ t > 0, \\ u(x, 0) = f(x). \end{cases}
+$$
+
+Prove that this initial value problem admits a unique global (that is, for all $x \in \mathbb{R}$ and $t \ge 0$) $C^1$ solution $u(x, t)$ if and only if $f'(x) \ge -3$ for all $x \in \mathbb{R}$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}
+
+\begin{exercise}
+Let $\Omega$ be an open bounded subset of $\mathbb{R}^n$ with smooth boundary $\partial \Omega$. If $u(x) \in C^2(\Omega) \cap C(\overline{\Omega})$ is a solution of the boundary value problem
+
+$$
+\begin{cases} -\Delta u = -u^5, & x \in \Omega, \\ u(x) = 0, & x \in \partial \Omega, \end{cases}
+$$
+
+prove that $u(x)$ must be identically zero on $\Omega$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}
+
+\begin{exercise}
+For any finite constant $c \in \mathbb{R}$, prove that there is at most one solution $u \in C^2([0, 1] \times [0, \infty))$ to the following problem:
+
+$$
+\begin{cases} u_{tt} - u_{xx} + c\, u_t + u = f(x, t), & x \in (0, 1),\ t > 0, \\ u(0, t) = u(1, t) = 0, & t > 0, \\ u(x, 0) = g(x),\quad u_t(x, 0) = h(x), & x \in (0, 1). \end{cases}
+$$
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}
+
+\begin{exercise}
+Consider the porous medium equation
+
+$$
+\rho_t = (\rho^m)_{xx},
+$$
+
+where $\rho(x, t) \ge 0$ and $m \ge 1$. Like the heat equation, the porous medium equation admits self-similar solutions of the form
+
+$$
+\rho(x, t) = A\, t^{\alpha}\, \varphi\!\left(\frac{x}{t^{\beta}}\right)
+$$
+
+for some constants $\alpha$, $\beta$, and $A$, in the sense that the equation for $\varphi$ is an ODE in the new variable $\xi = \frac{x}{t^{\beta}}$.
+
+Determine $\alpha$ and $\beta$ for the following two classes of self-similar solutions:
+
+\textbf{(1)}
+
+$\lim_{x \to -\infty} \rho(x, t) = \rho_- > 0$ and $\lim_{x \to +\infty} \rho(x, t) = \rho_+ > 0$
+
+\textbf{(2)}
+
+$\lim_{x \to -\infty} \rho(x, t) = 0$ and $\int_{-\infty}^{+\infty} \rho(x, t)\, dx = M > 0$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}

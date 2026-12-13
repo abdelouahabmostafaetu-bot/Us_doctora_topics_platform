@@ -1,0 +1,554 @@
+\chapter{Topology}
+% 73 exercises from batch 1 (first 50 US exams).
+
+\begin{exercise}
+Let $L/\mathbb{Q}$ be an algebraic extension. Suppose that for all $a \in L$, the extension $\mathbb{Q}(a)/\mathbb{Q}$ has degree at most $2$.
+
+Show that $[L : \mathbb{Q}] \le 2$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-11}}
+
+\begin{exercise}
+Let $M$ and $N$ be compact manifolds without boundary of dimension $k > 0$ and $n - k > 0$, respectively. For any point $x \in N$ let $i_x : M \to M \times N$ be the map $i_x(p) = (p, x)$.
+
+\textbf{(a)} Show that $i_x$ is not homotopic to a constant map. (Hint: use intersection numbers.)
+
+\textbf{(b)} Show that any smooth map from $M$ into $S^n$ is homotopic to a constant map. (Hence $S^n$ is not a non-trivial product.)
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-31}}
+
+\begin{exercise}
+Let $M$ be a compact $n$-manifold without boundary. Let $f : M \to \mathbb{R}^n$ be a smooth map.
+
+Show that for every point $x \in M$ outside a measure zero subset, the preimage $f^{-1}(x)$ consists of an even number of points.
+
+(Hint: if you can replace $\mathbb{R}^n$ with a compact manifold, you can use degree theory.)
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-31}}
+
+\begin{exercise}
+Suppose that $M$ is an orientable $n$-manifold and $\omega$ is an $(n-1)$-form on $M$. If the integral of $\omega$ over every $(n-1)$-dimensional submanifold of $M$ is zero, show that $d\omega = 0$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-31}}
+
+\begin{exercise}
+Recall that the cone over a space $X$ is the quotient $CX = (X \times [0,1]) / (X \times \{0\})$.
+
+If the cone over $S^n$ is homeomorphic to the cone over $X$, show that $X$ is either contractible or homotopy equivalent to $S^n$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-31}}
+
+\begin{exercise}
+Suppose $G$ is a $3$-connected nonplanar graph and $e = uv \in E(G)$ such that $G/e$ (the graph obtained from $G$ by contracting $e$) is $3$-connected and planar.
+
+Show that $G$ contains a subdivision of $K_5$ or $K_{3,3}$ in which both $u$ and $v$ are branch vertices.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-61}}
+
+\begin{exercise}
+Let $B$ be a ball in $\mathbb{R}^n$ ($n \ge 2$) with radius $R$ with boundary $\partial B$. Let $f(x)$ and $g(x)$ be continuous functions such that
+
+$$
+\max \{ \| f(x) \|_{L^{\infty}(B)},\; \| g(x) \|_{L^{\infty}(\partial B)} \} = M
+$$
+
+for some positive constant $M$. If $u$ is a smooth solution of the following problem
+
+$$
+\begin{cases} -\Delta u = f, & x \in B, \\ u = g, & \text{on } \partial B, \end{cases}
+$$
+
+prove that there exists a constant $C$, depending only on $n$ and $R$, such that
+
+$$
+\max_{\bar{B}} |u| \le CM.
+$$
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-71}}
+
+\begin{exercise}
+Let $X$ and $Y$ be topological spaces. Recall that a function $f : X \to Y$ is open if for any open subset $U$ of $X$, the image $f(U)$ is open in $Y$.
+
+\textbf{(i)} If $f$ is continuous, does it follow that $f$ is open? (Prove or give a counterexample.)
+
+\textbf{(ii)} If $f$ is open, does it follow that $f$ is continuous? (Prove or give a counterexample.)
+
+\textbf{(iii)} Suppose that $X = Y \times Z$ is a product of topological spaces equipped with the product topology, and that $f$ is the first projection. Show that $f$ is open.
+
+\textbf{(iv)} Suppose that $X = Y \times Z$ is a product of topological spaces equipped with the product topology, and that $f$ is the first projection. If $A$ is a closed subset of $X$, does it follow that $f(A)$ is closed in $Y$? (Prove or give a counterexample.)
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-31}}
+
+\begin{exercise}
+Let $X$ be a topological space and let $\{ A_\alpha \}$ be a nonempty collection of connected subsets of $X$ such that $\bigcap_\alpha A_\alpha \neq \emptyset$. Show that the union $\bigcup_\alpha A_\alpha$ is connected.
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-31}}
+
+\begin{exercise}
+\textbf{(i)} Let $X$ and $Y$ be topological spaces and suppose that $X$ is compact and $Y$ is Hausdorff. Show that if $f : X \to Y$ is a continuous bijection, then $f$ is a homeomorphism.
+
+\textbf{(ii)} Give an example of two topological spaces $X$ and $Y$ and a continuous bijection $f : X \to Y$ that is not a homeomorphism.
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 3. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-31}}
+
+\begin{exercise}
+Let $X$, $Y$, and $Z$ be path connected, locally path connected spaces, and let $p : X \to Z$, $q : X \to Y$, and $r : Y \to Z$ be continuous maps with $p = r \circ q$. If $p : X \to Z$ and $r : Y \to Z$ are covering maps, prove that $q : X \to Y$ is also a covering map.
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-31}}
+
+\begin{exercise}
+Let $M$ be the surface of genus $2$ with one boundary component $\gamma$.
+
+\textbf{(i)} Find a CW complex structure for $M$ and use it to compute $\pi_1(M)$. Write your answer as a presentation.
+
+\textbf{(ii)} Prove that there is no retraction from $M$ to $\gamma$, where $\gamma$ is the boundary curve. (Hint: use $\pi_1(M)$.)
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-31}}
+
+\begin{exercise}
+Prove that no two of the following three spaces are homeomorphic:
+
+\textbf{(i)} $\mathbb{R}^2$
+
+\textbf{(ii)} $\mathbb{R}^3$
+
+\textbf{(iii)} The unit sphere $S^2$
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-31}}
+
+\begin{exercise}
+Let $f : \mathbb{RP}^2 \to S^1 \times S^1$ be continuous.
+
+\textbf{(i)} Determine $f_*$, the induced map on fundamental groups.
+
+\textbf{(ii)} Prove that $f$ is null homotopic.
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-31}}
+
+\begin{exercise}
+Suppose $\vec{v} \in C^\infty(\mathbb{R}^3; V)$ is such that $\vec{v}(x_1, x_2, x_3, t) = \nabla^\perp \psi(x_1, x_2, t) = \partial_2 \psi\, \hat{e}_1 - \partial_1 \psi\, \hat{e}_2$ for some scalar function $\psi \in C^\infty(\mathbb{R}^2 \times \mathbb{R}_+)$.
+
+\textbf{(a)} Show that there is a scalar field $f(x_1, x_2, t)$ such that $\nabla \times \vec{v} = f \hat{e}_3$ and $f = -\Delta \psi$.
+
+\textbf{(b)} If, for some smooth pressure field $p$, we have that $\vec{v}$ satisfies the Navier–Stokes equation $\rho_0 (\partial_t v_j + v_i \partial_i v_j) = \mu \Delta v_j - \partial_j p$, prove that $\partial_t f + \vec{v} \cdot \nabla f = \frac{\mu}{\rho_0} \Delta f$. Here $\rho_0$ and $\mu$ are positive constants.
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-41}}
+
+\begin{exercise}
+Let $X$ be a compact, connected topological space, $T : X \to X$ a continuous mapping, and $f : X \to \mathbb{R}$ a continuous function. Prove that there exists $x \in X$ such that $f(T(x)) = f(x)$.
+
+*Hint: Consider the set of values of the function $f(T(x)) - f(x)$.*
+\end{exercise}
+\source{University Of Arizona, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-university-of-arizona-2026-specialty-31}}
+
+\begin{exercise}
+Let $x^2 + y^2 = 1$ and $z^2 + w^2 = 1$ be the unit circles in (two copies of) $\mathbb{R}^2$, with standard orientations. Consider their Cartesian product $\{(x, y, z, w) : x^2 + y^2 = 1,\ z^2 + w^2 = 1\}$ as a submanifold $\mathbb{T}^2$ of $\mathbb{R}^4$ with the standard product orientation. Compute
+
+$$
+\int_{\mathbb{T}^2} \omega
+$$
+
+where $\omega = xyz \; dw \wedge dy$.
+\end{exercise}
+\source{University Of Arizona, 2026, specialty exam, problem 3. \url{https://docmathdz.dev/topics/us-university-of-arizona-2026-specialty-31}}
+
+\begin{exercise}
+The Klein bottle can be defined as a square $[0, 1] \times [0, 1]$ with $(s, 0)$ identified with $(s, 1)$ and $(0, t)$ identified with $(1, 1 - t)$ for every $0 \le s, t \le 1$. In terms of this realization, find a presentation for the fundamental group (at some base point).
+\end{exercise}
+\source{University Of Arizona, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-arizona-2026-specialty-31}}
+
+\begin{exercise}
+\textbf{(a)} Using calculus only, show that a one-form $\eta$ on $S^1$ is exact if and only if
+
+$$
+\int_{S^1} \eta = 0.
+$$
+
+\textbf{(b)} Using Mayer-Vietoris sequence applied to de Rham cohomology, show that a two-form $\omega$ on $S^2$ is exact if and only if
+
+$$
+\int_{S^2} \omega = 0.
+$$
+\end{exercise}
+\source{University Of Arizona, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-university-of-arizona-2026-specialty-31}}
+% Remark: OCR note: the integral signs over $S^1$ and $S^2$ are missing from the PDF text layer; they were reconstructed from the printed domains.
+
+\begin{exercise}
+Let $E \subset \mathbb{R}$ be uncountable. Prove that there exists $x \in E$ such that, for every $r > 0$, $E \cap (x - r, x + r)$ is uncountable.
+\end{exercise}
+\source{University Of California Irvine Uci, 2026, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-university-of-california-irvine-uci-2026-specialty-21}}
+\begin{solution}
+Suppose not: for every $x \in E$, there exists $r_x > 0$ such that $E \cap (x - r_x, x + r_x)$ is countable.
+
+For each $x \in E$, choose an open interval $I_x = (a_x, b_x)$ with rational endpoints containing $x$ and contained in $(x - r_x, x + r_x)$. Then $E \cap I_x$ is countable.
+
+Let $\mathcal{I} = \{ I_x : x \in E \}$. Since the set of intervals with rational endpoints is countable, $\mathcal{I}$ is countable. Also $E = \bigcup_{I \in \mathcal{I}} (E \cap I)$.
+
+The right-hand side is a countable union of countable sets, hence is countable. This contradicts the assumption that $E$ is uncountable.
+
+Therefore there exists $x \in E$ such that for every $r > 0$, $E \cap (x - r, x + r)$ is uncountable.
+\end{solution}
+
+\begin{exercise}
+Let $f$ be an entire function. Suppose there exist constants $C>0$ and $N\ge0$, and a sequence $R_k\to+\infty$, such that for every $k$,
+
+$$
+\max_{|z|=R_k}|f(z)|\le CR_k^N.
+$$
+
+Prove that $f$ is a polynomial of degree at most $N$.
+\end{exercise}
+\source{University Of California Irvine Uci, 2026, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-university-of-california-irvine-uci-2026-specialty-23}}
+
+\begin{exercise}
+\textbf{(a)} Show that if $X$ is a compact connected metric space and $f : X \to \mathbb{R}$ is continuous, then $f(X)$ is a finite closed interval $[a, b]$.
+
+\textbf{(b)} Suppose $X$ is a metric space such that for every continuous function $f : X \to \mathbb{R}$, the image $f(X)$ is a finite closed interval. Show that $X$ must be compact and connected.
+\end{exercise}
+\source{University Of California Irvine Uci, 2026, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-university-of-california-irvine-uci-2026-specialty-26}}
+\begin{solution}
+\textbf{(a)} Since $X$ is compact and $f$ is continuous, $f(X)$ is compact in $\mathbb{R}$. Since $X$ is connected and $f$ is continuous, $f(X)$ is connected in $\mathbb{R}$. The compact connected subsets of $\mathbb{R}$ are exactly the finite closed intervals $[a, b]$.
+
+\textbf{(b)} If $X$ were not connected, there would exist a continuous surjection $X \to \{0, 1\}$, whose image is not an interval.
+
+If $X$ were not compact, there would exist a sequence $(x_n)$ with no convergent subsequence. By Urysohn's lemma on the metric space $X$, one can construct a continuous function $f : X \to \mathbb{R}$ with $f(x_n) = n$, so $f(X)$ is unbounded — not a finite closed interval. Hence $X$ is compact and connected.
+\end{solution}
+
+\begin{exercise}
+For $\dot u=f(u)$, $u(0)=u_0$, state existence/uniqueness and smooth dependence; prove blowup of $|u(t)|$ if the maximal right endpoint $\beta<\infty$; prove global existence under $|f(u)|\le a+b|u|$.
+\end{exercise}
+\source{University Of California Irvine Uci, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-university-of-california-irvine-uci-2026-specialty-41}}
+
+\begin{exercise}
+Use center manifold theory to determine local asymptotic stability of the origin for
+
+$$
+\dot x=y+ax^3,
+\qquad
+\dot y=-y+bx^2+xy^2.
+$$
+\end{exercise}
+\source{University Of California Irvine Uci, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-university-of-california-irvine-uci-2026-specialty-41}}
+
+\begin{exercise}
+Let $X$ be a complete separable metric space and let $\mu$ be a positive finite Borel measure on $X$.
+
+Prove that for each $\varepsilon > 0$, there exists a compact set $K \subseteq X$ such that $\mu(X \setminus K) < \varepsilon$.
+\end{exercise}
+\source{University Of California Los Angeles Ucla, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-university-of-california-los-angeles-ucla-2026-specialty-21}}
+
+\begin{exercise}
+Let $y=P(x)/Q(x)\in F(x)$ with coprime $P,Q\in F[x]$, $Q\ne0$, and $n=\max(\deg P,\deg Q)\ge1$. Prove $[F(x):F(y)]=n$.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 10. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-11}}
+
+\begin{exercise}
+Let $P=\{(x,y,0):(x,y)\in\mathbb R^2\}$, $t(x,y,z)=(x,y,z+1)$, and $L=\{(0,0,z):z\in\mathbb R\}$. For $n\ge0$, let $X_n$ be the one-point compactification of $L\cup\bigcup_{i=0}^{n-1}t^i(P)$. Use van Kampen's theorem to compute $\pi_1(X_n)$.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-31}}
+
+\begin{exercise}
+Let $P^-=\{(x,y,0)\in\mathbb R^3:(x,y)\ne(0,0)\}$ and $E=P^-\cup S^2$. Compute $H_1(E)$ and prove that there is no retraction $E\to P^-$.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-31}}
+
+\begin{exercise}
+Give an example of an injective immersion $f:M\to N$ that is not an embedding. Prove that if $M$ is compact, every injective immersion $M\to N$ is an embedding.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-31}}
+
+\begin{exercise}
+Prove that $U(n)$ is a manifold and determine its real dimension.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-31}}
+
+\begin{exercise}
+Let $\gamma:S^1\to\mathbb R^2$ be a smooth embedding and $\eta=-\frac{y}{x^2+y^2}\,dx+\frac{x}{x^2+y^2}\,dy$. Determine all possible values of $\int_\gamma\eta$.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 9. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-31}}
+
+\begin{exercise}
+Compute the de Rham cohomology groups of $S^2$. You may use Mayer-Vietoris.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 12. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-31}}
+
+\begin{exercise}
+Explain how to construct the degree-$\le n$ interpolating polynomial through $(x_i,y_i)$, $i=0,\ldots,n$, using both Lagrange polynomials and divided differences. State an interpolation-error formula involving the $(n+1)$st derivative when $y_i=f(x_i)$.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-41}}
+
+\begin{exercise}
+Prove that Simpson's rule is exact for cubic polynomials. Deduce that the composite Simpson rule with even $n$ and nodes $x_i=a+i(b-a)/n$ has error $O(n^{-4})$ for smooth $f$.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-41}}
+
+\begin{exercise}
+Given $P_3(x)=\tfrac12(5x^3-3x)$, derive the three-node Gauss-Legendre rule of maximal order for $\int_0^1 h(t)\,dt$. State the largest degree $d$ for which it is exact for every polynomial of degree at most $d$.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-41}}
+
+\begin{exercise}
+If algebraic $\alpha$ has odd degree over $F$, prove $F(\alpha)=F(\alpha^2)$.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-11}}
+
+\begin{exercise}
+Prove every lower-semicontinuous real function on a metric space is Borel measurable.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-21}}
+
+\begin{exercise}
+Define a basis for a topology; give two bases for $\mathbb R^2$ and prove they generate the Euclidean topology.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+Define quotient topology, state its universal property, and identify the cone on $S^1$ with the disk.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+Define homotopy equivalence and give homotopy-equivalent nonhomeomorphic spaces.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+Show subsets with finite even complement form a basis for the cofinite topology on infinite $X$, and analyze finite $X$.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+Find and prove the path components of $\mathbb R^2$ with lexicographic order topology.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+For finitely supported sequences $A\subset\mathbb R^\omega$, prove $A$ is dense in the product topology but not in the box topology.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+Prove every isometry of a compact metric space onto itself is surjective and hence a homeomorphism.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+Construct the one-point compactification of a locally compact Hausdorff space and identify that of $S^1\times(0,1]$.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 9. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+State van Kampen's theorem and compute the fundamental group obtained by attaching a $2$-cell to a torus along one factor.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 10. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+State path lifting and prove a covering transformation fixing one point is the identity.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 12. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+Classify connected three-sheeted covers of $S^1\vee S^1$ and determine which are regular.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 13. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+For each of the four pairs $(X,A)$ in the source, construct a retraction or prove none exists.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 14. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-32}}
+
+\begin{exercise}
+Suppose that $f: \mathbb{R}^+ \to \mathbb{R}^+$ is a continuous function with the property that for every $x \in \mathbb{R}^+$,
+
+$$
+\lim_{n \to \infty} f(nx) = 0 \quad (\text{where } n \in \mathbb{N}).
+$$
+
+Prove that
+
+$$
+\lim_{t \to \infty} f(t) = 0 \quad (\text{where } t \in \mathbb{R}).
+$$
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-22}}
+
+\begin{exercise}
+For which $r \in \mathbb{R}$ is $\varphi^{-1}(r)$ a smooth manifold, and when it is, what is its dimension, when
+
+$$
+\varphi: \mathbb{R}^3 \to \mathbb{R}: (x, y, z) \mapsto x^2 + 5y^2 - 3z^2\,?
+$$
+
+(This means: if $\varphi^{-1}(r)$ is a manifold, prove it, and if $\varphi^{-1}(r)$ is not a manifold, prove that too.)
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-32}}
+
+\begin{exercise}
+Let $l_x$, $l_y$, and $l_z$ be the coordinate axes in $\mathbb{R}^3$ and set $W = \mathbb{R}^3 \setminus (l_x \cup l_y \cup l_z)$. Compute the fundamental group of $W$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-32}}
+
+\begin{exercise}
+Let $M$ and $N$ be smooth, compact, connected manifolds of the same dimension $n$. Suppose $f: M \to N$ is a smooth map and there is a regular value $y \in N$ such that $f^{-1}(y)$ consists of 3 points. Show that $f$ is surjective.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-32}}
+
+\begin{exercise}
+Let $X$ be a manifold and $p: \widetilde{X} \to X$ its universal covering space, that is, $\widetilde{X}$ is a covering space that is simply connected. If $\widetilde{X}$ is compact, show that the fundamental group of $X$ is finite.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-32}}
+
+\begin{exercise}
+For any two compact, connected, non-empty smooth manifolds $M$ and $N$, show that any submersion $f: M \to N$ is surjective.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-32}}
+
+\begin{exercise}
+Let $Q_n$ be the quotient space of $\mathbb{R}^n$ by the antipodal involution, that is, $u, v \in \mathbb{R}^n$ are identified in $Q_n$ if and only if $u = -v$. Show that $Q_2$ is homeomorphic to $\mathbb{R}^2$ and that $Q_3$ is not a topological manifold.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-32}}
+
+\begin{exercise}
+Let $S$ be a smoothly embedded circle in $\mathbb{RP}^2$. Suppose that $X$ is the space obtained by gluing two copies of $\mathbb{RP}^2$ along the identity map of $S$. List all possible (isomorphism classes of) the fundamental group of $X$. Explain why every group on your list is the fundamental group of some $X$ as above, and conversely, the fundamental group of every such $X$ is on your list.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-32}}
+
+\begin{exercise}
+Let $k \ge 2$ be an integer and $G$ be a connected graph.
+
+\textbf{(1)}
+
+Show that if $|V(G)| \ge k + 1$ and $\delta(G) \ge k/2$, then $G$ contains a path of length $k$. (This implies $\mathrm{ex}(n, P_k) = \frac{k-1}{2}\, n$.)
+
+\textbf{(2)}
+
+Show that if $G$ has no path of length $k$, then $\chi'(G) \le (k + 1)/2$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 3. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-62}}
+
+\begin{exercise}
+Consider the following planar, autonomous system:
+
+$$
+\begin{cases} \dot{x} = -x + y^2 \\ \dot{y} = -2x^2 + 2xy^2. \end{cases}
+$$
+
+Prove that $y = x^2$ is an invariant manifold of this vector field. Prove that there exists a heteroclinic connection between the equilibrium points $(0, 0)$ and $(1, 1)$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}
+
+\begin{exercise}
+Show that every open subset $U$ of $\mathbb{R}$ can be written as a countable disjoint union $\bigcup_{n \in \mathbb{N}} (a_n, b_n)$ of open intervals.
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-22}}
+
+\begin{exercise}
+Let $X$ and $Y$ be topological spaces, and let $f : X \to Y$ be a function. Prove that the following two statements are equivalent.
+
+\textbf{(i)} For every open subset $V$ of $Y$, the set $f^{-1}(V)$ is open in $X$.
+
+\textbf{(ii)} For all $A \subseteq X$, the following inclusion holds: $f(\bar{A}) \subseteq \overline{f(A)}$.
+
+What property of $f$ do these equivalent statements define?
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-31}}
+
+\begin{exercise}
+Prove that a compact Hausdorff space is normal. (Recall that a space $X$ is normal if for each pair $A$, $B$ of disjoint closed sets of $X$, there exist disjoint open sets of $X$ containing $A$ and $B$ respectively.)
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-31}}
+
+\begin{exercise}
+Consider the set of rational numbers $\mathbb{Q}$ as a subspace of $\mathbb{R}$.
+
+\textbf{(i)} Find the components and path components of $\mathbb{Q}$. Is $\mathbb{Q}$ connected? Path connected?
+
+\textbf{(ii)} Show that $\mathbb{Q}$ is not locally connected and not locally path connected.
+
+\textbf{(iii)} Do any of your answers to the above questions change if you instead use the discrete topology on $\mathbb{Q}$?
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 3. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-31}}
+
+\begin{exercise}
+\textbf{(i)} Define what it means for two spaces to have the same homotopy type.
+
+\textbf{(ii)} Do the letters of the alphabet "A" and "O" (viewed as subspaces of the plane) have the same homotopy type? Explain.
+
+\textbf{(iii)} If $X$ and $Y$ have the same homotopy type and $X$ is compact, must $Y$ also be compact? Sketch a proof or give a counterexample.
+
+\textbf{(iv)} If $X$ and $Y$ have the same homotopy type and $X$ is path connected, must $Y$ also be path connected? Sketch a proof or give a counterexample.
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-31}}
+
+\begin{exercise}
+The suspension of a topological space $X$ is the quotient space $\Sigma X = X \times [0, 1] / {\sim}$ where $(x, t) \sim (y, s)$ if and only if either $(x, t) = (y, s)$ or $s = t = 1$ or $s = t = 0$.
+
+\textbf{(i)} Prove that the suspension $\Sigma X$ need not be simply connected.
+
+\textbf{(ii)} Prove that the suspension $\Sigma X$ is simply connected if $X$ is path connected. (Hint: use the Seifert–van Kampen Theorem.)
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-31}}
+
+\begin{exercise}
+\textbf{(i)} Show that if $f : X \to Y$ is a continuous bijection from a compact space $X$ to a Hausdorff space $Y$, then $f$ is a homeomorphism.
+
+\textbf{(ii)} Give an example (with justification) of topological spaces $X$ and $Y$, and a continuous bijection $f : X \to Y$ that is not a homeomorphism. Which hypotheses in (i) do your examples fail?
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-32}}
+
+\begin{exercise}
+\textbf{(i)} Define what it means for a topological space to be connected.
+
+\textbf{(ii)} Using only the definition of connectedness, prove the following: Let $\{ Y_n \}_{n=1}^{\infty}$ be a sequence of connected subsets of a topological space $X$. Suppose that $Y_n \cap Y_{n+1}$ is nonempty for all $n$. Show that $\bigcup_n Y_n$ is connected.
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-32}}
+
+\begin{exercise}
+Let $X$ and $Y$ be topological spaces, and let $p : X \to Y$ be a closed, continuous surjection.
+
+\textbf{(i)} Prove: given any $y \in Y$ and any open set $U$ in $X$ containing $p^{-1}(y)$, there is a neighborhood $V$ of $y$ in $Y$ such that $p^{-1}(V) \subseteq U$.
+
+\textbf{(ii)} Prove that if $Y$ is compact and $p^{-1}(y)$ is compact for every $y \in Y$, then $X$ is compact.
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 3. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-32}}
+
+\begin{exercise}
+Let $p : \tilde{X} \to X$ be a covering space with $\tilde{X}$ path-connected. Explicitly define the action of $\pi_1(X, x)$ on the fiber $p^{-1}(x)$ for a given point $x \in X$. Show that this is a group action which is transitive (i.e. given any pair of elements in $p^{-1}(x)$, there exists a group element taking one to the other).
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-32}}
+
+\begin{exercise}
+Let $X$ be the space obtained by gluing a disk $D^2$ to a torus $T^2 = S^1 \times S^1$ by identifying the boundary of $D^2$ with the loop $\alpha : [0, 1] \to T^2$ given by $\alpha(t) = (4\pi t, 0)$ (i.e. $\alpha$ is a curve that wraps around the first $S^1$ factor twice). More precisely, if $\beta : [0, 1] \to \partial D^2 = S^1$ is the boundary loop of $D^2$, then $X$ is the quotient space $X = T^2 \sqcup D^2 / {\sim}$ with $\alpha(t) \sim \beta(t)$ for all $t \in [0, 1]$.
+
+State the Seifert–van Kampen Theorem and use it to find the fundamental group of $X$. Make sure to verify all the hypotheses of the theorem. Write your final answer as a presentation.
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-32}}
+
+\begin{exercise}
+For each pair of spaces $(X, A)$ in the following list, determine whether or not a retraction $r : X \to A$ exists. If a retraction exists, construct it as explicitly as possible and demonstrate that it is a retraction. Is your construction a deformation retraction (no justification needed for this part)? If a retraction does not exist, prove it.
+
+\textbf{(a)} $X = \mathbb{R}^2 \setminus \{(0, 0)\}$, the punctured plane, and $A = \{(0, 1)\}$, a single point.
+
+\textbf{(b)} $X = D^2 = \{ (x, y) \in \mathbb{R}^2 : x^2 + y^2 \le 1 \}$, $A = S^1 = \{ (x, y) \in \mathbb{R}^2 : x^2 + y^2 = 1 \}$.
+
+\textbf{(c)} $X$ is $\mathbb{R}^3$ with the three coordinate axes removed, and $A$ is the unit sphere in $\mathbb{R}^3$ with the 6 points $(\pm 1, 0, 0), (0, \pm 1, 0), (0, 0, \pm 1)$ removed.
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-32}}
+
+\begin{exercise}
+The suspension of a topological space $X$ is the quotient space $\Sigma X = X \times [0, 1] / {\sim}$ where $(x, t) \sim (y, s)$ if and only if either $(x, t) = (y, s)$ or $s = t = 1$ or $s = t = 0$.
+
+\textbf{(i)} Prove that the suspension $\Sigma X$ need not be simply connected.
+
+\textbf{(ii)} Prove that the suspension $\Sigma X$ is simply connected if $X$ is path connected. (Hint: use the Seifert–van Kampen Theorem. Make sure to verify all the hypotheses of the theorem.)
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-32}}
+
+\begin{exercise}
+Let $\mathbb{RP}^2$ denote the real projective plane.
+
+\textbf{(i)} Compute the fundamental group of $\mathbb{RP}^2$. (You may assume a result about fundamental groups of CW complexes.)
+
+\textbf{(ii)} Show that every continuous map $f : \mathbb{RP}^2 \to S^1$ is null-homotopic. (Hint: use covering space theory.)
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-32}}

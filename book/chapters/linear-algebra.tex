@@ -1,0 +1,214 @@
+\chapter{Linear Algebra}
+% 21 exercises from batch 1 (first 50 US exams).
+
+\begin{exercise}
+\textbf{(a)} Suppose $n$ is a positive integer and that $A$ is an $n \times n$ matrix with real entries such that $A^2 = -I$. Prove that $n$ is even and that $\det(A) = 1$.
+
+\textbf{(b)} Show that for every even positive integer $n$, there exists an $n \times n$ square matrix $A$ with real entries such that $A^2 = -I$, where $I$ denotes the $n \times n$ identity matrix.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-11}}
+
+\begin{exercise}
+Consider
+
+$$
+x' = A(t)x + g(t), \qquad \text{where } A(t) = \begin{pmatrix} 1 + \cos t & 0 & 0 \\ 0 & 1 & 1 \\ 0 & -1 & -2 \end{pmatrix}
+$$
+
+and $g \in C^0$ is $2\pi$-periodic.
+
+Prove that there exists a unique $2\pi$-periodic solution.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-71}}
+
+\begin{exercise}
+Let $V$ be a finite-dimensional complex vector space and $f : V \to V$ any linear operator on $V$. Choose a basis $\{ v_1, \dots, v_n \}$ for $V$ and its dual basis $\{ v^1, \dots, v^n \}$ for $V^*$ satisfying $v^i(v_j) = 1$ if $i = j$ and $v^i(v_j) = 0$ if $i \neq j$. Define the trace of $f$ as the complex number $\operatorname{Tr}(f) = \sum_{i=1}^n v^i(f(v_i))$.
+
+\textbf{(a)} Write $f(v_i) = \sum_{j=1}^n m_{ij} v_j$ for some square matrix $(m_{ij})_{n \times n}$. Show that $\operatorname{Tr}(f) = \sum_{i=1}^n m_{ii}$.
+
+\textbf{(b)} Show that $\operatorname{Tr}(f) = \sum_{i=1}^n \alpha_i$ where $\alpha_i$ are the eigenvalues of $f$ counted with multiplicity. Hence, conclude that $\operatorname{Tr}(f)$ does not depend on the choice of the basis $\{ v_1, \dots, v_n \}$.
+
+\textbf{(c)} A sequence of complex numbers $\{ a_0, a_1, \dots \}$ is said to be linearly recursive if it satisfies a non-zero polynomial $g(x) = g_0 + g_1 x + \dots + g_m x^m \in \mathbb{C}[x]$, that is,
+
+$$
+g_0 a_n + g_1 a_{n+1} + \dots + g_m a_{n+m} = 0 \quad \text{for all } n \ge 0.
+$$
+
+Show that the sequence $\{ \operatorname{Tr}(f^i) \mid i = 0, 1, \dots \}$ satisfies the characteristic polynomial of the linear operator $f$ and hence is linearly recursive.
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 9. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-11}}
+
+\begin{exercise}
+Consider the tensor $S = -y\, \hat{e}_1 \otimes \hat{e}_2 - y\, \hat{e}_2 \otimes \hat{e}_1 + x\, \hat{e}_1 \otimes \hat{e}_3 + x\, \hat{e}_3 \otimes \hat{e}_1 + 2\hat{e}_3 \otimes \hat{e}_3$ on $\mathbb{R}^3$.
+
+\textbf{(a)} Compute the characteristic polynomial for $S$.
+
+\textbf{(b)} Compute the eigenvalues of $S$ for $(x, y, z)$ on the line $\{x = 0, y = 1\}$.
+
+\textbf{(c)} Compute $\nabla \cdot S$.
+\end{exercise}
+\source{Louisiana State University Lsu, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-41}}
+
+\begin{exercise}
+Let $A$ be a square complex matrix, such that $A^* = A$. Show that all eigenvalues of $A$ are real.
+\end{exercise}
+\source{University Of Arizona, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-university-of-arizona-2026-specialty-11}}
+% Remark: NEEDS REVIEW: the text layer prints the hypothesis as "ᵗA = A" (transpose), under which the claim fails for complex symmetric matrices; the intended condition is presumably the conjugate transpose $A^* = A$ (Hermitian). Transcribed as $A^* = A$ — verify against the original PDF.
+
+\begin{exercise}
+Given a prime number $p$, find the number of $2 \times 2$ matrices $A$ over $\mathbb{F}_p$ such that $A^2$ is the zero matrix.
+\end{exercise}
+\source{University Of Arizona, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-university-of-arizona-2026-specialty-11}}
+
+\begin{exercise}
+Soit $A$ une matrice réelle $n \times n$ telle que
+
+$$
+A^3 = A.
+$$
+
+Décrire toutes les formes canoniques de Jordan possibles de $A$.
+\end{exercise}
+\source{University Of California Berkeley Ucb, 2026, general exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-california-berkeley-ucb-2026-general-11}}
+
+\begin{exercise}
+Diagonaliser orthogonalement la matrice symétrique
+
+$$
+A = \begin{pmatrix} 2 & 1 & 1 \\ 1 & 2 & 1 \\ 1 & 1 & 2 \end{pmatrix}.
+$$
+
+Plus précisément :
+
+\textbf{1.} Trouver les valeurs propres et les espaces propres de $A$.
+
+\textbf{2.} Dans l'espace propre de la valeur propre multiple, utiliser le procédé de Gram–Schmidt pour produire une base orthonormée.
+
+\textbf{3.} Former une matrice orthogonale $Q$ à partir de vos vecteurs propres orthonormés et vérifier que $Q^{\top} A Q$ est diagonale. Donner $Q$ et $Q^{\top} A Q$ explicitement.
+\end{exercise}
+\source{University Of California Berkeley Ucb, 2026, general exam, problem 6. \url{https://docmathdz.dev/topics/us-university-of-california-berkeley-ucb-2026-general-11}}
+
+\begin{exercise}
+Soit $M = (m_{i,j})$, $0 \le i, j < n$, une matrice complexe $n \times n$ avec $m_{i,j} = m_{i+j}$ pour des constantes $m_i$ vérifiant $m_i = m_{n+i}$.
+
+Déterminer les valeurs propres de $M$.
+\end{exercise}
+\source{University Of California Berkeley Ucb, 2026, general exam, problem 13. \url{https://docmathdz.dev/topics/us-university-of-california-berkeley-ucb-2026-general-11}}
+
+\begin{exercise}
+Pour des matrices carrées complexes $A_i$, on pose
+
+$$
+F_n(A_1, \dots, A_n) = \sum_{\sigma \in S_n} \operatorname{sign}(\sigma)\, A_{\sigma(1)} A_{\sigma(2)} \cdots A_{\sigma(n)},
+$$
+
+la somme portant sur le groupe symétrique $S_n$, et $\operatorname{sign}(\sigma)$ valant $1$ ou $-1$ selon que $\sigma$ est paire ou impaire.
+
+Montrer que $F_n$ s'annule si tous ses arguments sont des matrices $m \times m$ et $n > m^2$.
+
+(Indication : montrer d'abord que $F_n$ s'annule si deux arguments sont égaux.)
+\end{exercise}
+\source{University Of California Berkeley Ucb, 2026, general exam, problem 14. \url{https://docmathdz.dev/topics/us-university-of-california-berkeley-ucb-2026-general-11}}
+
+\begin{exercise}
+Show that there exist $\varepsilon > 0$ and $\delta > 0$ such that for any matrix $A$ that is $\varepsilon$-close to the identity, there exists a unique matrix $X$ in the $\delta$-neighborhood of the identity matrix such that $X^2 = A$.
+\end{exercise}
+\source{University Of California Irvine Uci, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-university-of-california-irvine-uci-2026-specialty-26}}
+\begin{solution}
+Let $V = M_n(\mathbb{R})$. Define $F : V \to V$ by $F(X) = X^3 + X - I$.
+
+Then $F(I) = I^3 + I - I = I$, and $F$ is continuously differentiable.
+
+The derivative of $F$ at $I$ applied to $H \in V$ is
+
+$$
+DF(I)(H) = H I^2 + I H I + I^2 H + H = 4H.
+$$
+
+Thus $DF(I) = 4 \cdot \mathrm{id}_V$, which is an invertible linear map on $V$.
+
+By the inverse function theorem, $F$ is a local $C^1$-diffeomorphism near $I$. Thus there exist $\varepsilon, \delta > 0$ such that for any matrix $A$ with $\|A - I\| < \varepsilon$, there exists a unique matrix $X$ with $\|X - I\| < \delta$ such that $F(X) = A$, i.e. $X^3 + X = A + I$.
+
+Applying the same to $G(X) = X^2$, we get the unique square root $X^2 = A$ with $DG(I)(H) = 2H$.
+\end{solution}
+
+\begin{exercise}
+For
+
+$$
+A=\begin{pmatrix}1&0\\0&1\\0&1\end{pmatrix},
+\qquad b=(1,2,3)^T,
+$$
+
+find an SVD, the minimum-norm least squares solution, and prove basic singular-value norm inequalities.
+\end{exercise}
+\source{University Of California Irvine Uci, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-california-irvine-uci-2026-specialty-41}}
+
+\begin{exercise}
+Analyze the quotient $q_k=v^Tx_{k+1}/v^Tx_k$ for $x_{k+1}=Ax_k$ when $A$ is diagonalizable.
+\end{exercise}
+\source{University Of California Irvine Uci, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-university-of-california-irvine-uci-2026-specialty-41}}
+
+\begin{exercise}
+For $A=\begin{pmatrix}2&1.2&0\\1&-1&2\\-0.5&0&6\end{pmatrix}$, use Gershgorin's theorem to identify three circles, each containing exactly one eigenvalue. For a generic initial vector, determine the limit of the eigenvalue approximations produced by the power method.
+\end{exercise}
+\source{University Of Iowa, 2026, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-41}}
+
+\begin{exercise}
+For $T(f)(x)=f(x+1)$ on polynomials of degree at most $3$, find its matrix, characteristic polynomial, minimal polynomial, and Jordan form.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-11}}
+
+\begin{exercise}
+Determine the rational canonical form from the given minimal and characteristic polynomials, and decide whether those two polynomials always determine it.
+\end{exercise}
+\source{University Of Oklahoma Ou, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-12}}
+
+\begin{exercise}
+Let $A \in \mathrm{Mat}_{n \times n}(F)$ be an idempotent matrix, i.e., $A^2 = A$, with entries in a field $F$. Prove that $\mathrm{Im}(A) \oplus \ker(A) = F^n$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-12}}
+
+\begin{exercise}
+Let $T: V \to V$ be a linear operator on a finite-dimensional vector space over a field $F$. Show that
+
+$$
+\mathrm{rank}(T) + \mathrm{rank}(T^3) \ge 2\, \mathrm{rank}(T^2).
+$$
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-12}}
+
+\begin{exercise}
+Define a real matrix $M$ to be $n$-rich if every $n \times n$ submatrix of $M$ has rank at least $2$ (over $\mathbb{R}$). Prove that for all $n$ sufficiently large, if $K = 2^{0.4n}$, then there exists an $n$-rich $0$-$1$ matrix (i.e., all entries are $0$ or $1$) $M$ of dimensions $K \times K$.
+\end{exercise}
+\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-62}}
+
+\begin{exercise}
+Let $A, B \in M_n(F)$ be square matrices of size $n$ with entries in a field $F$.
+
+\textbf{(a)} Describe an algorithm to decide whether $A$ and $B$ are similar. That is, whether there is an invertible matrix $P \in GL_n(F)$ such that $B = PAP^{-1}$.
+
+\textbf{(b)} Let
+
+$$
+A = \begin{pmatrix} 1 & 0 & 1 & 0 \\ 4 & 3 & -2 & 0 \\ -2 & 1 & 5 & 0 \\ 2 & 0 & -1 & 3 \end{pmatrix}.
+$$
+
+The Smith form of $xI_4 - A$ is $\operatorname{diag}(1, 1, x - 3, (x - 3)^3)$. Write down the rational canonical form $C$ of $A$, and the Jordan canonical form $J$ of $A$. Are there matrices $P, Q \in GL_4(\mathbb{Q})$ such that $C = PAP^{-1}$ and $J = QAQ^{-1}$? Explain.
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-11}}
+
+\begin{exercise}
+Let
+
+$$
+A = \begin{pmatrix} 2 & -4 & 1 & 3 \\ 2 & -3 & 0 & 2 \\ 0 & -1 & 1 & 2 \\ 1 & -1 & -1 & 0 \end{pmatrix}.
+$$
+
+The Smith form of $xI_4 - A$ is $\operatorname{diag}(1, 1, x^2 + 1, x^2 + 1)$.
+
+\textbf{(a)} Write down the rational canonical form $C$ of $A$, and the Jordan canonical form $J$ of $A$.
+
+\textbf{(b)} Are there matrices $P, Q \in GL_4(\mathbb{Q})$ such that $C = PAP^{-1}$ and $J = QAQ^{-1}$? Explain.
+\end{exercise}
+\source{Louisiana State University Lsu, 2025, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2025-specialty-12}}

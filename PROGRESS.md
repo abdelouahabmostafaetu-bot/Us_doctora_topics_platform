@@ -1,0 +1,75 @@
+# World Exams Book — Progress
+
+## Batch 1 (done)
+- Scope: United States topics (`us-*`, published), ordered by year descending then slug ascending.
+- Exams processed: 50 of 1037 (38 from 2026, 12 from 2025).
+- Exercises classified: 382.
+- Rule: every exercise goes to exactly one chapter; no difficulty ordering; source under every exercise; solution included only when present in the data.
+- Next batch: continue from position 51 in the same ordering (year desc, slug asc), skipping the slugs below.
+
+## Exercises per chapter (batch 1)
+- Real Analysis: 108
+- Complex Analysis: 15
+- Algebra: 106
+- Linear Algebra: 21
+- Topology: 73
+- Partial Differential Equations: 9
+- Ordinary Differential Equations: 7
+- Probability and Statistics: 11
+- Numerical Analysis: 4
+- Number Theory: 2
+- Combinatorics and Discrete Mathematics: 8
+- Geometry: 4
+- Other Topics: 14
+
+## Processed exam slugs (batch 1)
+- us-georgia-institute-of-technology-georgia-tech-2026-specialty-11 (8 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2026-specialty-21 (8 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2026-specialty-31 (8 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2026-specialty-51 (8 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2026-specialty-61 (6 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2026-specialty-71 (8 exercises)
+- us-louisiana-state-university-lsu-2026-specialty-11 (10 exercises)
+- us-louisiana-state-university-lsu-2026-specialty-21 (12 exercises)
+- us-louisiana-state-university-lsu-2026-specialty-31 (8 exercises)
+- us-louisiana-state-university-lsu-2026-specialty-41 (12 exercises)
+- us-rutgers-university-2026-general-1 (0 exercises)
+- us-temple-university-2026-specialty-1 (0 exercises)
+- us-temple-university-2026-specialty-1-2 (0 exercises)
+- us-temple-university-2026-specialty-1-3 (0 exercises)
+- us-university-of-arizona-2026-specialty-1 (0 exercises)
+- us-university-of-arizona-2026-specialty-1-2 (0 exercises)
+- us-university-of-arizona-2026-specialty-1-3 (0 exercises)
+- us-university-of-arizona-2026-specialty-11 (10 exercises)
+- us-university-of-arizona-2026-specialty-21 (6 exercises)
+- us-university-of-arizona-2026-specialty-31 (6 exercises)
+- us-university-of-california-berkeley-ucb-2026-general-11 (16 exercises)
+- us-university-of-california-irvine-uci-2026-specialty-11 (9 exercises)
+- us-university-of-california-irvine-uci-2026-specialty-21 (6 exercises)
+- us-university-of-california-irvine-uci-2026-specialty-23 (9 exercises)
+- us-university-of-california-irvine-uci-2026-specialty-26 (9 exercises)
+- us-university-of-california-irvine-uci-2026-specialty-41 (9 exercises)
+- us-university-of-california-los-angeles-ucla-2026-specialty-11 (10 exercises)
+- us-university-of-california-los-angeles-ucla-2026-specialty-21 (12 exercises)
+- us-university-of-california-riverside-ucr-2026-specialty-5 (0 exercises)
+- us-university-of-florida-2026-specialty-12 (6 exercises)
+- us-university-of-iowa-2026-specialty-11 (12 exercises)
+- us-university-of-iowa-2026-specialty-31 (12 exercises)
+- us-university-of-iowa-2026-specialty-41 (10 exercises)
+- us-university-of-oklahoma-ou-2026-specialty-11 (8 exercises)
+- us-university-of-oklahoma-ou-2026-specialty-12 (8 exercises)
+- us-university-of-oklahoma-ou-2026-specialty-21 (10 exercises)
+- us-university-of-oklahoma-ou-2026-specialty-22 (8 exercises)
+- us-university-of-oklahoma-ou-2026-specialty-32 (14 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2025-specialty-12 (8 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2025-specialty-22 (8 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2025-specialty-32 (8 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2025-specialty-52 (8 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2025-specialty-62 (6 exercises)
+- us-georgia-institute-of-technology-georgia-tech-2025-specialty-72 (8 exercises)
+- us-louisiana-state-university-lsu-2025-specialty-11 (9 exercises)
+- us-louisiana-state-university-lsu-2025-specialty-12 (9 exercises)
+- us-louisiana-state-university-lsu-2025-specialty-21 (12 exercises)
+- us-louisiana-state-university-lsu-2025-specialty-22 (12 exercises)
+- us-louisiana-state-university-lsu-2025-specialty-31 (8 exercises)
+- us-louisiana-state-university-lsu-2025-specialty-32 (8 exercises)
