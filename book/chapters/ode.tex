@@ -58,3 +58,182 @@ $$
 
 exist for all $t > 0$? Why / why not?
 \end{problembox}
+\begin{problembox}{ODE-008}{University Of California Irvine Uci \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+For Heun's method
+
+$$
+k_1=hf(t_n,y_n),\quad k_2=hf(t_n+h,y_n+k_1),\quad
+ y_{n+1}=y_n+\frac12(k_1+k_2),
+$$
+
+determine the local and global orders, discuss stability, and determine the absolute stability region.
+\end{problembox}
+
+\begin{problembox}{ODE-009}{University Of California Irvine Uci \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+There is a one-parameter family of two-stage, second-order Runge--Kutta methods for $y'=f(x,y)$:
+
+$$
+d^{(1)}=hf(x_n,y_n),\qquad d^{(2)}=hf(x_n+\alpha h,y_n+\alpha d^{(1)}),
+$$
+
+$$
+y_{n+1}=y_n+\left(1-\frac{1}{2\alpha}\right)d^{(1)}+\frac{1}{2\alpha}d^{(2)}.
+$$
+
+\textbf{(a)} Verify that these schemes, for all values of $\alpha$, are second order accurate.
+
+\textbf{(b)} Show that these schemes, for all values of $\alpha$, have exactly the same absolute stability domain.
+
+\textbf{(c)} Verify that the absolute stability domain, along the negative real axis, extends exactly over $[-2,0]$.
+\end{problembox}
+
+\begin{problembox}{ODE-010}{University Of Iowa \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Let $u$ be smooth and harmonic on $\mathbb R^3\setminus\overline{B_1}$, with $u=0$ on $\partial B_1$ and $u(X)\to1$ as $|X|\to\infty$. Prove existence and uniqueness. Determine, with proof, whether the analogous conclusion holds in two dimensions.
+\end{problembox}
+\begin{problembox}{ODE-011}{University Of Oklahoma Ou \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 15}
+Prove that there is no continuous antipode-preserving map $g : S^2 \to S^1$. Recall that $f : S^n \to S^m$ is \textit{antipode-preserving} if $f(x) = -f(-x)$ for any $x \in S^n$.
+\end{problembox}
+
+\begin{problembox}{ODE-012}{University Of California Irvine Uci \textperiodcentered\ 2024 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Define a Lyapunov function and prove a strong Lyapunov function excludes periodic orbits. Then analyze
+
+$$
+\dot x=-y-2x^3,
+\qquad
+\dot y=2x+py-y^3-4x^2y
+$$
+
+using $V(x,y)=2x^2+y^2$.
+\end{problembox}
+
+\begin{problembox}{ODE-013}{University Of California Irvine Uci \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+For
+
+$$
+\dot x=px+x^3+y\sin x,
+\qquad
+\dot y=-y-2x^2,
+$$
+
+determine local asymptotic stability of $(0,0)$ for each $p$ and classify the bifurcation at $p=0$.
+\end{problembox}
+
+\begin{problembox}{ODE-014}{University Of California Irvine Uci \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Show that
+
+$$
+\dot x=x+y-x(2x^2+3y^2),
+\qquad
+\dot y=-x+y-y(2x^2+3y^2)
+$$
+
+has at least one periodic orbit, and discuss stability.
+\end{problembox}
+
+\begin{problembox}{ODE-015}{University Of California Irvine Uci \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+For the midpoint method, derive the error equation, order, stability criterion, and absolute stability region.
+\end{problembox}
+
+\begin{problembox}{ODE-016}{University Of Iowa \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+For the planar system in Question 2 of the source, use a Lyapunov function to prove that the origin is asymptotically stable, determine its basin of attraction, decide whether periodic solutions exist, and sketch the global phase portrait.
+\end{problembox}
+
+\begin{problembox}{ODE-017}{University Of Iowa \textperiodcentered\ 2023 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Consider $\dot x=x(1-r)-y$, $\dot y=y(1-r)+x$, where $r^2=x^2+y^2$. The system has the periodic solution $\gamma(t)=(\cos t,\sin t)^T$. Compute the Poincaré map or Floquet multipliers and determine the stability of $\gamma$.
+\end{problembox}
+
+\begin{problembox}{ODE-018}{University Of Iowa \textperiodcentered\ 2020 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Use the standard perturbation bound for $Ax=b$ to estimate the digits of accuracy when $A$ and $b$ are known to five digits and $\kappa(A)\approx10^3$. Then combine Wilkinson's backward-error estimate for LU factorization with a modest growth factor to estimate the relative forward error in terms of $\kappa_\infty(A)$.
+\end{problembox}
+
+\begin{problembox}{ODE-019}{University Of Iowa \textperiodcentered\ 2018 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Let $u$ and $v$ be bounded continuous solutions of $w_t-w_{xx}=2$ on $\mathbb R\times(0,T]$ with initial values $f$ and $g$. If $f\le g$, prove $u\le v$.
+\end{problembox}
+
+\begin{problembox}{ODE-020}{University Of Iowa \textperiodcentered\ 2015 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Use a perturbation theorem to estimate accuracy when input data have five digits and $\kappa(A)\approx10^3$. Then use Wilkinson's LU backward-error estimate and a modest growth factor to bound the relative forward error in terms of $\kappa_\infty(A)$.
+\end{problembox}
+
+\begin{problembox}{ODE-021}{University Of Iowa \textperiodcentered\ 2014 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+For $y_{n+1}=y_n+\frac h2[f(t_n,y_n)+f(t_{n+1},y_{n+1})]$, define the stability region and determine it rigorously.
+\end{problembox}
+
+\begin{problembox}{ODE-022}{University Of Iowa \textperiodcentered\ 2014 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+Use the perturbation theorem for linear systems to estimate the number of correct digits when the matrix and right-hand side are known to five digits and $\kappa(A)\approx10^3$. Use Wilkinson's backward-error estimate to express the relative solution error in terms of $\kappa_\infty(A)$ when the growth factor is modest.
+\end{problembox}
+
+\begin{problembox}{ODE-023}{University Of California Los Angeles Ucla \textperiodcentered\ 2013 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 10}
+Let $f:\mathbb C\to\mathbb C$ be nonconstant and entire. Without using either Picard theorem, show that there are arbitrarily large $z$ for which $f(z)$ is a positive real number.
+\end{problembox}
+
+\begin{problembox}{ODE-024}{University Of Wisconsin Madison Uw Madison \textperiodcentered\ 2011 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Let $L=\{E\}$, where $E$ is a binary relation symbol. Let $\Sigma$ in $L$ be the axioms that say that $E$ is an equivalence relation. Let $\varphi$ be a sentence of $L$ which is consistent with $\Sigma$. Prove that $\varphi$ is true in some finite model of $\Sigma$.
+\end{problembox}
+
+\begin{problembox}{ODE-025}{University Of Wisconsin Madison Uw Madison \textperiodcentered\ 2011 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Let $T$ be a complete countable theory with an infinite model. Show that there are countable models $\mathcal{M}_{q}$ of $T$ for each $q\in\mathbb{Q}$ so that $q<r\Rightarrow\mathcal{M}_{q}\prec\mathcal{M}_{r}\wedge\mathcal{M}_{q}\neq\mathcal{M}_{r}$.
+\end{problembox}
+
+\begin{problembox}{ODE-026}{University Of Wisconsin Madison Uw Madison \textperiodcentered\ 2011 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
+Let $T$ be a complete countable theory. Show that the following are equivalent:
+
+\textbf{(a)} $T$ has a prime model $\mathcal{N}$ such that there is an $\mathcal{M}\prec\mathcal{N}$ with $\mathcal{M}\neq\mathcal{N}$.
+
+\textbf{(b)} $T$ has an uncountable atomic model.
+\end{problembox}
+
+\begin{problembox}{ODE-027}{University Of Wisconsin Madison Uw Madison \textperiodcentered\ 2011 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
+Suppose that $T$ is a first order theory in the language $L$. Show the following are equivalent.
+
+\textbf{(a)} $T$ is equivalent to a set of sentences of the form $\forall x\,\exists\bar{y}\,\varphi(x,\bar{y})$ where $\varphi$ is quantifier-free,
+
+\textbf{(b)} If $\mathcal{A}$ is an $L$-structure and for every $a\in\mathcal{A}$, there is a substructure of $\mathcal{A}$ which contains $a$ and is a model of $T$, then $\mathcal{A}$ is a model of $T$.
+\end{problembox}
+
+\begin{problembox}{ODE-028}{University Of Wisconsin Madison Uw Madison \textperiodcentered\ 2010 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Assume that $\Sigma$ is a complete theory with infinite models in a countable language $L$. Assume further that $P\in L$ is a unary predicate symbol, and that for any model $\mathcal{M}$ of $\Sigma$, $P^{\mathcal{M}}$ is an infinite sub-structure of $\mathcal{M}$ (so, $P^{\mathcal{M}}$ is closed under the functions of $\mathcal{M}$). Let $\Sigma_{P}$ be the theory of these $P^{\mathcal{M}}$. Consider the following statements.
+
+\textbf{(a)} If $\Sigma$ is $\aleph_{0}$-categorical, then $\Sigma_{P}$ is $\aleph_{0}$-categorical.
+
+\textbf{(b)} If $\Sigma$ is $\aleph_{1}$-categorical, then $\Sigma_{P}$ is $\aleph_{1}$-categorical.
+
+\textbf{(c)} If $\Sigma$ is $\omega$-stable, then $\Sigma_{P}$ is $\omega$-stable.
+
+Prove (a) and (c) and give a counter-example for (b).
+\end{problembox}
+
+\begin{problembox}{ODE-029}{University Of Wisconsin Madison Uw Madison \textperiodcentered\ 2010 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 11}
+Assume $V=L$. A nice theory is a complete theory $T$ in the language of set theory such that $\{\alpha<\omega_{1}:L_{\alpha}\models T\}$ is uncountable. Prove that there are $\aleph_{1}$ nice theories.
+
+You may use Tarski's Theorem on the undefinability of truth without proof.
+\end{problembox}
+
+\begin{problembox}{ODE-030}{University Of Iowa \textperiodcentered\ 2008 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
+Consider $\dot\theta=1+2r\cos\theta$. Draw phase portraits for the different parameter regimes, find all bifurcation values, draw the bifurcation diagram in the $(r,\theta)$-plane, and compute the period in the oscillatory regime.
+\end{problembox}
+
+\begin{problembox}{ODE-031}{University Of Iowa \textperiodcentered\ 2008 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
+For $\dot x=r-x^2$, $\dot y=x-y$, with $r>0$, find all equilibria and their linearizations, compute eigenvalues and eigenvectors, classify stability for both the linear and nonlinear systems, and sketch the phase portrait.
+\end{problembox}
+
+\begin{problembox}{ODE-032}{University Of Iowa \textperiodcentered\ 2008 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
+For $\dot x=x(3-2x-y)$ and $\dot y=y(2-x-y)$ in the first quadrant, find all equilibria, analyze stability, draw nullclines and phase portraits, and identify basins of attraction of stable equilibria.
+\end{problembox}
+
+\begin{problembox}{ODE-033}{University Of Iowa \textperiodcentered\ 2008 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
+For $x''=x-4x^3$, find and classify all equilibria, find a conserved quantity, and sketch the phase portrait.
+\end{problembox}
+
+\begin{problembox}{ODE-034}{University Of Oregon \textperiodcentered\ 2008 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+Use the method of acyclic models to show $\alpha \smile \beta = (-1)^{|\alpha| |\beta|} \beta \smile \alpha$ in cohomology.
+\end{problembox}
+
+\begin{problembox}{ODE-035}{University Of Oregon \textperiodcentered\ 2007 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
+Let $f : X \to X \times I$ be $f(x) = (x, 0)$, and $g : X \to X \times I$ be $g(x) = (x, 1)$.
+
+Consider $f_{\sharp}, g_{\sharp} : C_*(X) \to C_*(X \times I)$ and prove, using acyclic models, that these two maps are chain homotopic. (You may assume $H_*(X) = 0$ if $X$ is contractible.)
+\end{problembox}
+
+\begin{problembox}{ODE-036}{University Of California Los Angeles Ucla \textperiodcentered\ 2005 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
+For $T:V\to V$ and $0\ne v\in V$, prove existence and uniqueness of the monic polynomial of least degree annihilating $v$, and prove it divides every polynomial annihilating $v$.
+\end{problembox}
