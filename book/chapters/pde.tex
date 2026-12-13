@@ -1,7 +1,7 @@
 \chapter{Partial Differential Equations}
-% 9 exercises from batch 1 (first 50 US exams).
+\chapterintro{Elliptic, parabolic, and hyperbolic equations.}{\Delta u}
 
-\begin{exercise}
+\begin{problembox}{PDE-001}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
 Let $f(x,t)$, $g(x)$, and $h(x)$ be bounded and smooth functions of their arguments, with $g(0) = g(1) = h(0) = h(1) = 0$.
 
 For any finite constant $c \in \mathbb{R}$ and any non-negative constant $d \in \mathbb{R}$, prove that there is at most one solution $u \in C^2([0,1] \times [0, \infty))$ to the following problem
@@ -9,10 +9,9 @@ For any finite constant $c \in \mathbb{R}$ and any non-negative constant $d \in 
 $$
 \begin{cases} u_{tt} - u_{xx} + c u_t + d u = f(x, t), & x \in (0,1),\; t > 0, \\ u(0, t) = u(1, t) = 0, & t > 0, \\ u(x, 0) = g(x),\; u_t(x, 0) = h(x), & x \in (0,1). \end{cases}
 $$
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-71}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PDE-002}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
 Assume that $u \in C^{2,1}((0, \pi) \times (0, \infty))$ solves
 
 $$
@@ -28,15 +27,13 @@ $$
 $$
 
 (Hint: it is possible to use the separation of variables method.)
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-71}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PDE-003}{Louisiana State University Lsu \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
 Let $\Omega \subset \mathbb{R}^3$ be bounded and open. Consider the following PDE in the weak sense: $\nabla \cdot A(x) \nabla u(x) + \lambda u(x) = f(x)$ for $f \in L^2(\Omega)$ where $A(x) \in \mathbb{R}^{3 \times 3}$ is self-adjoint, positive-definite, and bounded. Show there exists a weak solution $u \in H^1_{A, 0}(\Omega)$, which is the closure of $C_c^\infty(\Omega)$ with respect to the norm $\|\psi\|^2 := \int_\Omega \nabla \psi(x) \cdot A(x) \nabla \psi(x)\, dx$, for all $\lambda$ (with at most countably many exceptions).
-\end{exercise}
-\source{Louisiana State University Lsu, 2026, specialty exam, problem 9. \url{https://docmathdz.dev/topics/us-louisiana-state-university-lsu-2026-specialty-41}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PDE-004}{University Of California Los Angeles Ucla \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 9}
 Let $\mathbb{D} = \{z \in \mathbb{C} : |z| < 1\}$ be the unit disc, and let $\mathcal{D}$ be the space of functions $f$ holomorphic in $\mathbb{D}$ such that
 
 $$
@@ -50,15 +47,13 @@ $$
 $$
 
 Show that $\mathcal{D}$ is a Hilbert space, that for each $a \in \mathbb{D}$ the map $f \mapsto f(a)$ is a continuous linear functional on $\mathcal{D}$, and find an explicit function $K_a \in \mathcal{D}$ such that $f(a) = (f, K_a)$ for all $f \in \mathcal{D}$.
-\end{exercise}
-\source{University Of California Los Angeles Ucla, 2026, specialty exam, problem 9. \url{https://docmathdz.dev/topics/us-university-of-california-los-angeles-ucla-2026-specialty-21}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PDE-005}{University Of Oklahoma Ou \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
 Prove continuity, decay, and differentiability properties of the Laplace transform stated in the source.
-\end{exercise}
-\source{University Of Oklahoma Ou, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-22}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PDE-006}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
 Assume that $f(x) \in C^1(\mathbb{R})$ is a uniformly bounded function with bounded and continuous first-order derivative. Consider the initial value problem
 
 $$
@@ -66,10 +61,9 @@ $$
 $$
 
 Prove that this initial value problem admits a unique global (that is, for all $x \in \mathbb{R}$ and $t \ge 0$) $C^1$ solution $u(x, t)$ if and only if $f'(x) \ge -3$ for all $x \in \mathbb{R}$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PDE-007}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
 Let $\Omega$ be an open bounded subset of $\mathbb{R}^n$ with smooth boundary $\partial \Omega$. If $u(x) \in C^2(\Omega) \cap C(\overline{\Omega})$ is a solution of the boundary value problem
 
 $$
@@ -77,19 +71,17 @@ $$
 $$
 
 prove that $u(x)$ must be identically zero on $\Omega$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PDE-008}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
 For any finite constant $c \in \mathbb{R}$, prove that there is at most one solution $u \in C^2([0, 1] \times [0, \infty))$ to the following problem:
 
 $$
 \begin{cases} u_{tt} - u_{xx} + c\, u_t + u = f(x, t), & x \in (0, 1),\ t > 0, \\ u(0, t) = u(1, t) = 0, & t > 0, \\ u(x, 0) = g(x),\quad u_t(x, 0) = h(x), & x \in (0, 1). \end{cases}
 $$
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PDE-009}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
 Consider the porous medium equation
 
 $$
@@ -113,5 +105,4 @@ $\lim_{x \to -\infty} \rho(x, t) = \rho_- > 0$ and $\lim_{x \to +\infty} \rho(x,
 \textbf{(2)}
 
 $\lim_{x \to -\infty} \rho(x, t) = 0$ and $\int_{-\infty}^{+\infty} \rho(x, t)\, dx = M > 0$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-72}}
+\end{problembox}

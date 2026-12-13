@@ -3,18 +3,68 @@
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsthm,mathtools,amscd}
-\usepackage{hyperref}
-\usepackage{geometry}
-\geometry{margin=2.5cm}
-\newtheorem{exercise}{Exercise}[chapter]
-\newenvironment{solution}{\par\noindent\textbf{Solution.}\ }{\par}
-\newcommand{\source}[1]{\par\vspace{2pt}{\small\textit{Source: #1}}\par\vspace{8pt}}
-\title{Doctorate Entrance Examination Problems\\Classified by Chapter}
-\author{DocMath DZ}
-\date{\today}
+\usepackage[margin=2.6cm,headheight=14pt]{geometry}
+\usepackage[dvipsnames]{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{microtype}
+\usepackage[hidelinks,pdftitle={American Doctoral Mathematics Problems},pdfauthor={DocMath DZ}]{hyperref}
+\definecolor{navy}{HTML}{1B2A4A}
+\definecolor{cream}{HTML}{FAF6EC}
+\definecolor{gold}{HTML}{B9975B}
+\definecolor{warmgray}{HTML}{6B6257}
+\pagecolor{white}
+% Problem box
+\newtcolorbox{problembox}[2]{breakable,enhanced,colback=cream!45,colframe=navy,boxrule=0.6pt,arc=1.5mm,left=4mm,right=4mm,top=3mm,bottom=3.5mm,before skip=6mm,after skip=6mm,title={\textbf{PROBLEM #1}\hfill{\small #2}},fonttitle=\small,coltitle=white,colbacktitle=navy}
+\newcommand{\chapterintro}[2]{\begin{center}{\color{gold}\rule{2.2cm}{0.8pt}}\\[4mm]{\large\itshape #1}\\[5mm]{\color{navy}\Huge $#2$}\end{center}\vspace{6mm}}
+\titleformat{\chapter}[display]{\normalfont\color{navy}}{\filleft\large\MakeUppercase{\chaptertitlename} \thechapter}{2mm}{\filleft\Huge\bfseries}[\vspace{2mm}{\color{gold}\titlerule[1pt]}]
+\titlespacing*{\chapter}{0pt}{18mm}{10mm}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[LE]{\small\color{warmgray} AMERICAN DOCTORAL MATHEMATICS PROBLEMS}
+\fancyhead[RO]{\small\color{warmgray} \leftmark}
+\fancyfoot[C]{\small\color{warmgray} \thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlist{topsep=2mm,itemsep=1.5mm}
 \begin{document}
-\maketitle
+% COVER
+\begin{titlepage}
+\pagecolor{cream}
+\begin{center}
+\vspace*{18mm}
+{\color{gold}\rule{3cm}{1pt}}\\[10mm]
+{\color{navy}\Huge\bfseries AMERICAN DOCTORAL\\[3mm] MATHEMATICS PROBLEMS\par}
+\vspace{8mm}
+{\large\itshape Exercises, Qualifying Exams,\\ and Graduate-Level Problems\par}
+\vspace{12mm}
+{\color{navy}\fontsize{54}{54}\selectfont $\displaystyle\int$}
+\vspace{12mm}
+
+{\large\scshape United States Edition\par}
+\vspace{6mm}
+{\color{warmgray} Independent educational compilation\par}
+\vfill
+{\color{gold}\rule{3cm}{1pt}}\\[4mm]
+{\small DocMath DZ}
+\end{center}
+\end{titlepage}
+\pagecolor{white}
+\thispagestyle{empty}\null\newpage
+% SOURCE NOTICE
+\chapter*{Sources and Editorial Notice}
+\addcontentsline{toc}{chapter}{Sources and Editorial Notice}
+This volume is a structured collection of mathematical exercises and examination problems drawn from the DocMath DZ archive of United States doctoral and qualifying examinations. Mathematical statements have been preserved as faithfully as possible. Only LaTeX syntax, typesetting, line breaks, and formatting have been corrected when necessary. Any unclear or damaged source material has been flagged for review rather than reconstructed by assumption.
+
+Every problem carries its source: the institution, the year, the examination type, and the original problem number. The complete source index, with a link to each original topic page, is kept in the project metadata. This is an independent educational compilation; it is not issued by, and does not claim affiliation with, any university.
+
+Problems are classified by mathematical subject into chapters. Within each chapter they follow the order of the source examinations, without ordering by difficulty. This first volume covers the first 50 examinations processed; progress is recorded in the project repository so that later volumes continue from the same point.
 \tableofcontents
+\chapter*{Introduction}
+\addcontentsline{toc}{chapter}{Introduction}
+This book is intended for graduate students preparing for doctoral and qualifying examinations, and for instructors looking for authentic examination problems organized by subject. Each chapter gathers every problem of its subject found in the processed examinations, so that a candidate revising real analysis, algebra, or topology can work through the corresponding chapter as a complete training set.
+
+Solutions are not included in this volume; the emphasis is on the problems themselves, exactly as posed. Readers are encouraged to attempt each problem under examination conditions before consulting any external solution.
 \input{chapters/real-analysis}
 \input{chapters/complex-analysis}
 \input{chapters/algebra}
@@ -28,4 +78,12 @@
 \input{chapters/combinatorics}
 \input{chapters/geometry}
 \input{chapters/other}
+% BACK MATTER
+\chapter*{A Closing Remark}
+\addcontentsline{toc}{chapter}{A Closing Remark}
+\begin{center}
+\vspace*{30mm}
+{\large\itshape ``A mathematical problem is not merely a question to be answered;\\ it is a structure to be understood.''}
+\end{center}
+\thispagestyle{empty}\null\newpage
 \end{document}

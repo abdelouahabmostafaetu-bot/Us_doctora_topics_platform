@@ -1,30 +1,27 @@
 \chapter{Combinatorics and Discrete Mathematics}
-% 8 exercises from batch 1 (first 50 US exams).
+\chapterintro{Counting, graphs, recurrences, and discrete structures.}{\binom{n}{k}}
 
-\begin{exercise}
+\begin{problembox}{CO-001}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
 Let $G$ be a triangle-free graph. Prove that
 
 $$
 \chi(G) \le 2\sqrt{|V(G)|}.
 $$
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-61}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{CO-002}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
 Let $G$ be a graph on $n$ vertices and assume that $K_4^- \not\subseteq G$, where $K_4^-$ is the graph obtained from $K_4$ by removing an edge.
 
 Show that $|E(G)| \le n^2/4$ for sufficiently large $n$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 3. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-61}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{CO-003}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
 If the edges of a complete graph are colored by $3$ colors, we say a vertex subset $U$ is \textit{color avoiding} if at most two of the colors appear on edges inside $U$.
 
 Prove that there exists $c > 0$ such that for all sufficiently large $n$, there is an edge coloring of the complete graph on $c \cdot \left( \frac{3}{2} \right)^{n/2}$ vertices with no color-avoiding subset of size $n$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-61}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{CO-004}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
 An \textit{induced cherry} in a graph $G$ is a triple of vertices $u, v, w$ such that $u \sim v$, $v \sim w$, and $u \not\sim w$.
 
 Find (with proof) a function $f : \mathbb{N} \to \{0, 1\}$ such that for $p \in [0, 1/2]$:
@@ -32,10 +29,9 @@ Find (with proof) a function $f : \mathbb{N} \to \{0, 1\}$ such that for $p \in 
 \textbf{1.} If $p = o(f(n))$ then with high probability $G(n, p)$ does not contain an induced cherry.
 
 \textbf{2.} If $p = \omega(f(n))$ then with high probability $G(n, p)$ contains an induced cherry.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-61}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{CO-005}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
 Let $n \ge 1$ and let $x_1, \dots, x_n$ be nonnegative integers less than $t$, where
 
 $$
@@ -47,24 +43,21 @@ Prove that there exist two distinct, disjoint subsets $I, J \subseteq [n]$ for w
 $$
 \sum_{i \in I} x_i^2 = \sum_{j \in J} x_j^2.
 $$
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-61}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{CO-006}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
 Let $G$ be a cubic graph. Show that $V(G)$ has a bipartition $X, Y$ such that $|X| = |Y|$ and $e(X, Y) \ge 2e(G)/3$, where $e(G)$ is the number of edges in $G$ and $e(X, Y)$ is the number of edges of $G$ between $X$ and $Y$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-62}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{CO-007}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
 Let $G$ be a 2-connected cubic plane graph. Show that if $G$ is 4-face-colorable then $G$ is also 3-edge-colorable.
 
 (Hint: consider a 4-face-coloring using elements from the cyclic group $\mathbb{Z}_4$.)
 
 Is this still true if $G$ is not 2-connected? Explain your answer.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-62}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{CO-008}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
 Let $k \ge 3$ and let $G$ be a graph where every vertex of $G$ lies in at most $d$ cycles of length $k$. Prove that if
 
 $$
@@ -72,5 +65,4 @@ d \le \binom{k-1}{2} k^{-3},
 $$
 
 then there exists a $2$-coloring of the vertices of $G$ so that no $k$-cycle is monochromatic.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-62}}
+\end{problembox}

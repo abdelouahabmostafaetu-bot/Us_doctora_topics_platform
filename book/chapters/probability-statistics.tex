@@ -1,14 +1,13 @@
 \chapter{Probability and Statistics}
-% 11 exercises from batch 1 (first 50 US exams).
+\chapterintro{Random variables, expectation, limit theorems, and inference.}{\mathbb{E}[X]}
 
-\begin{exercise}
+\begin{problembox}{PS-001}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 1}
 Fix a probability space $(\Omega, \mathcal{F}, \mathbb{P})$, and let $\Pi \subseteq \mathcal{F}$ be a $\pi$-system. Suppose that $A \in \mathcal{F}$ is independent of $\Pi$ in the sense that $\mathbb{P}(A \cap B) = \mathbb{P}(A) \mathbb{P}(B)$ for all $B \in \Pi$.
 
 Show that, if $A \in \sigma(\Pi)$, then $\mathbb{P}(A)$ is either zero or one.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 1. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-51}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-002}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 2}
 If $a \in \mathbb{R}$ and $b > 0$, we write $L_{a,b}$ for the lattice
 
 $$
@@ -18,19 +17,17 @@ $$
 We say that a random variable $X$ is \textit{distributed on a lattice} if there exist $a, b$ such that $\mathbb{P}(X \in L_{a,b}) = 1$.
 
 Show that $X$ is distributed on a lattice if and only if its characteristic function $\varphi_X$ satisfies $|\varphi_X(t^*)| = 1$ for some $t^* \neq 0$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 2. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-51}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-003}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 3}
 Let $X$ and $Y$ be independent random variables defined on the same probability space. Show that, if $X$ and $Y$ are independent and nonnegative, then we have a backwards triangle inequality in the sense that
 
 $$
 \| X + Y \|_{\infty} \ge \| X \|_{\infty} + \| Y \|_{\infty}.
 $$
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 3. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-51}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-004}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
 Let $(X_n)_{n \ge 1}$ be a sequence of identically distributed (not necessarily independent) random variables defined on the probability space $(\Omega, \mathcal{F}, \mathbb{P})$, all taking values in $\{0, 1, 2, 3, \dots\}$. Let $R_n = |\{ X_1, X_2, \dots, X_n \}|$ be the cardinality of the (random) set $\{ X_1, X_2, \dots, X_n \}$.
 
 \textbf{(i)} Show that for any $N \in \{0, 1, 2, \dots\}$,
@@ -42,10 +39,9 @@ $$
 and deduce the existence and value of $\lim_{n \to \infty} \mathbb{E} R_n / n$.
 
 \textbf{(ii)} Now assume that $X_1$ has finite expectation. Show that $\lim_{n \to +\infty} \mathbb{E} R_n / \sqrt{n} = 0$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-51}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-005}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 7}
 \textbf{(i)} Let $Z$ be a standard normal random variable. Show that, for all $x > 0$, we have $\mathbb{P}(Z \ge x) \le 1/x$.
 
 \textbf{(ii)} Recall that the Kolmogorov distance $d_K$ between the probability laws $\mu_X$ and $\mu_Y$ of the random variables $X$ and $Y$ is given by
@@ -61,10 +57,9 @@ d_K(\gamma_t * \mu, \mu) \le 2\sqrt{Ct}.
 $$
 
 (Hint: start by using part (i) to show that, for any $x \in \mathbb{R}$ and $h > 0$, $F_{\gamma_t * \mu}(x) - F_{\mu}(x) \le Ch + t/h$.)
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 7. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-51}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-006}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
 Let $X_1, X_2, \dots$ be independent random variables where each $X_n$, $n \ge 1$, has law
 
 $$
@@ -74,20 +69,17 @@ $$
 \textbf{(i)} Does $\sum_{n=1}^{+\infty} \operatorname{Var}\left( \frac{X_n}{n^2} \right)$ converge?
 
 \textbf{(ii)} Does $(X_n)_{n \ge 1}$ satisfy the strong law of large numbers?
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2026, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2026-specialty-51}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-007}{University Of Iowa \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 6}
 Use Gaussian elimination with partial pivoting to solve $x_1+x_2=1$ and $2x_1+3x_2=1$, showing every step.
-\end{exercise}
-\source{University Of Iowa, 2026, specialty exam, problem 6. \url{https://docmathdz.dev/topics/us-university-of-iowa-2026-specialty-41}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-008}{University Of Oklahoma Ou \textperiodcentered\ 2026 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 10}
 Prove existence of conditional expectation with respect to a sub-$\sigma$-algebra of Lebesgue measurable subsets of $[0,1]$.
-\end{exercise}
-\source{University Of Oklahoma Ou, 2026, specialty exam, problem 10. \url{https://docmathdz.dev/topics/us-university-of-oklahoma-ou-2026-specialty-21}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-009}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 4}
 On the probability space $(\Omega, \mathcal{F}, P)$, let $(X_n)_{n \ge 1}$ be a sequence of centered Gaussian (normal) random variables, each with variance $\sigma_n^2$, such that $\lim_{n \to +\infty} \sigma_n^2 = \sigma^2$ with $0 < \sigma^2 < +\infty$, and let $(Y_n)_{n \ge 1}$ be a sequence of random variables each having law
 
 $$
@@ -95,10 +87,9 @@ $$
 $$
 
 Show that the sequence $(X_n Y_n)_{n \ge 1}$ converges in law towards a random variable that you will identify.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 4. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-52}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-010}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 5}
 If $X$ is a random variable, define
 
 $$
@@ -114,10 +105,9 @@ Find an example of a random variable $X$ such that $M(X) = [0, \alpha)$.
 \textbf{(ii)}
 
 Find an example of a random variable $X$ such that $M(X) = [0, \alpha]$.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 5. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-52}}
+\end{problembox}
 
-\begin{exercise}
+\begin{problembox}{PS-011}{Georgia Institute Of Technology Georgia Tech \textperiodcentered\ 2025 \textperiodcentered\ specialty examination \textperiodcentered\ original problem 8}
 On the probability space $(\Omega, \mathcal{F}, P)$, let $(X_n)_{n \ge 1}$ be a sequence of independent and identically distributed Bernoulli random variables with parameter $1/2$, and let $Y_n = X_n X_{n+1}$, $n \ge 1$.
 
 \textbf{(i)}
@@ -127,5 +117,4 @@ Show that there exists a non-negative integer $m$ such that for any $n \ge 1$ an
 \textbf{(ii)}
 
 Let $S_n = \sum_{k=1}^{n} X_k X_{k+1}$. Show that $(S_n / n)_{n \ge 1}$ converges in probability towards a limit that you will identify.
-\end{exercise}
-\source{Georgia Institute Of Technology Georgia Tech, 2025, specialty exam, problem 8. \url{https://docmathdz.dev/topics/us-georgia-institute-of-technology-georgia-tech-2025-specialty-52}}
+\end{problembox}
